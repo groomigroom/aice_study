@@ -27,4 +27,4 @@ xgboost 0.90
 * 78에서 80쪽까지는 아래에 정리함
 * https://github.com/groomigroom/aice_study/blob/main/78%EC%AA%BD_%ED%94%BC%EB%B2%97%ED%85%8C%EC%9D%B4%EB%B8%94_%EC%83%9D%EC%84%B1%ED%95%98%EA%B8%B0.md
 * 81쪽부터꺼
-* 
+* https://github.com/groomigroom/aice_study/blob/main/81%EC%AA%BD_%EC%9D%B8%EB%8D%B1%EC%8A%A4_%EB%B0%8F_%EC%BB%AC%EB%9F%BC_%EB%A0%88%EB%B2%A8_%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0.md
