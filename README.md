@@ -10,12 +10,13 @@ AICE Associate 시험 환경의 버전을 다음과 같이 안내 드립니다.
 ㅇ 시험은 Jupyter Notebook(Python 3.10.13) 환경의 시험 전용 페이지에서 진행되며, 해당 페이지에서 코드를 작성하고 바로 실행할 수 있습니다.
 ㅇ 오픈북은 아래 7개 라이브러리의 공식 문서에 한해 허용됩니다. (다른 라이브러리나 외부 자료 참고는 불가)
 
-
-
-
-
-감사합니다.
-Team AICE 
+numpy 1.23.5
+pandas 1.5.3
+matplotlib 3.7.0
+seaborn 0.12.1
+scikit-learn 1.7.2
+tensorflow 2.13.0
+xgboost 0.90
 
 ```
 
