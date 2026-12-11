@@ -21,7 +21,7 @@ xgboost 0.90
 ```
 
 # 20쪽 아나콘타 설치하기는 12/8 보기
-# 111쪽 히스토그램부터
+# 141쪽부터 138-140파일 참고해서 만들기
 
 * 81쪽부터꺼
 * https://github.com/groomigroom/aice_study/blob/main/81%EC%AA%BD_%EC%9D%B8%EB%8D%B1%EC%8A%A4_%EB%B0%8F_%EC%BB%AC%EB%9F%BC_%EB%A0%88%EB%B2%A8_%EB%B3%80%EA%B2%BD%ED%95%98%EA%B8%B0.md
