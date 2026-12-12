@@ -2,13 +2,13 @@
 import seaborn as sns
 sns.catplot(y='airline', x='price', col='class', data=df)
 ```
-# categorical plot
+# ⬞ categorical plot
 ```
 범주형 산점도이다.
 범주형 데이터와 수치형 데이터의 관계를 시각화할 수 있는 그래프입니다.
 ```
 -------------
-# 범주형 데이터와 수치형 데이터
+# ⬞ 범주형 데이터와 수치형 데이터
 ---------------
 ```
 범주형 데이터는 대상을 특정 그룹이나 항목으로 나누는 데이터이고,
