@@ -10,14 +10,14 @@ plt.pie()에서 autopct='%.1f%%'는 각 부채꼴(조각)의 비율을 소수점
 
 # 자주 쓰는 변형 예시
 
-• '%.0f%%': 정수 퍼센트 (34%)
-• '%.2f%%': 소수점 둘째 자리 퍼센트 (34.26%)
-• '%.1f': % 기호 없이 숫자만 (34.3) [1] (https://benn.tistory.com/36), [2] (https://cosmosproject.tistory.com/435)
+* '%.0f%%': 정수 퍼센트 (34%)
+* '%.2f%%': 소수점 둘째 자리 퍼센트 (34.26%)
+* '%.1f': % 기호 없이 숫자만 (34.3)
 python
 import matplotlib.pyplot as plt
 
 ratio = [34, 32, 16, 18]
-labels = ['Apple', 'Banana', 'Melon', 'Grapes']
+labels = ['goo', 'rem', 'ee', 'mungmung']
 
 plt.pie(ratio, labels=labels, autopct='%.1f%%')
 plt.show()
