@@ -13,7 +13,7 @@ plt.pie()에서 autopct='%.1f%%'는 각 부채꼴(조각)의 비율을 소수점
 * '%.0f%%': 정수 퍼센트 (34%)
 * '%.2f%%': 소수점 둘째 자리 퍼센트 (34.26%)
 * '%.1f': % 기호 없이 숫자만 (34.3)
-python
+```python
 import matplotlib.pyplot as plt
 
 ratio = [34, 32, 16, 18]
@@ -21,5 +21,4 @@ labels = ['goo', 'rem', 'ee', 'mungmung']
 
 plt.pie(ratio, labels=labels, autopct='%.1f%%')
 plt.show()
-코드를 사용할 때는 주의가 필요합니다.
-더 자세한 옵션은 위키독스 파이 그래프 문서나 matplotlib 파이 차트 정리에서 함께 볼 수 있습니다. [1] (https://wikidocs.net/206299), [2] (https://benn.tistory.com/36)
+```
