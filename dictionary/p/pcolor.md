@@ -1,5 +1,10 @@
-파이썬 데이터 시각화에서 pcolor와 heatmap은 모두 2차원 배열(행렬)의 수치 데이터를 색상의 강도로 표현하는 히트맵(Heat map) 그래프를 그리는 함수입니다. [1] (https://wikidocs.net/282434), [2] (https://rfriend.tistory.com/419), [3] (https://zephyrus1111.tistory.com/104)
-두 함수는 결과물(색상 격자 그래프)은 비슷하지만, 소속 라이브러리와 편의 기능에서 차이가 있습니다. [1] (https://neddy0318.tistory.com/41), [2] (https://rfriend.tistory.com/419)
+```
+파이썬 데이터 시각화에서 pcolor와 heatmap은 모두 2차원
+배열(행렬)의 수치 데이터를 색상의 강도로 표현하는 히트맵(Heat map)
+그래프를 그리는 함수입니다.
+```
+두 함수는 결과물(색상 격자 그래프)은 비슷하지만, 소속 라이브러리와 편의 기능에서 차이가 있습니다.
+
 
 1. 핵심 개념 및 역할
 
