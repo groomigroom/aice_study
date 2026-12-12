@@ -6,19 +6,19 @@ np.arange는 NumPy(np)에서 지정한 범위 안에서 일정한 간격(step)�
 
 # 기본 사용법
 
-python
+```python
 np.arange(start, stop, step, dtype=None)
-코드를 사용할 때는 주의가 필요합니다.
-• start (선택, 기본값 0): 시작 숫자 (포함)
-• stop (필수): 끝 숫자 (미포함, [start, stop) 반열린구간)
-• step (선택, 기본값 1): 숫자 사이 간격
-• dtype (선택): 배열 자료형 지정(미지정 시 인자에서 자동 추론) [1] (https://www.youtube.com/watch?v=e-ZWcJ2JGnE&t=26), [2] (https://codepractice.tistory.com/88), [3] (https://jimmy-ai.tistory.com/45)
+```
+* start (선택, 기본값 0): 시작 숫자 (포함)
+* stop (필수): 끝 숫자 (미포함, [start, stop) 반열린구간)
+* step (선택, 기본값 1): 숫자 사이 간격
+* dtype (선택): 배열 자료형 지정(미지정 시 인자에서 자동 추론)
 
 # 사용 예시
 
-• np.arange(5) → array([0, 1, 2, 3, 4])
-• np.arange(2, 8, 2) → array([2, 4, 6])
-• np.arange(1.0, 2.0, 0.25) → array([1. , 1.25, 1.5 , 1.75]) [1] (https://translate.google.com/translate?u=https://www.quora.com/How-do-I-use-NumPy-arange&hl=ko&sl=en&tl=ko&client=sge), [2] (https://ex-em.com/ko/academy/Chapter2-AIalgorithm)
+* np.arange(5) → array([0, 1, 2, 3, 4])
+* np.arange(2, 8, 2) → array([2, 4, 6])
+* np.arange(1.0, 2.0, 0.25) → array([1. , 1.25, 1.5 , 1.75])
 
 # range()와 핵심 차이
 
