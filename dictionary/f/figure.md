@@ -32,8 +32,7 @@ fig, ax = plt.subplots(figsize=(8, 4))
 ax.plot([1, 2, 3], [2, 4, 1])
 코드를 사용할 때는 주의가 필요합니다.
 ```
-Figure vs Axes (비슷하게 헷갈리는 개념)
+# Figure vs Axes (비슷하게 헷갈리는 개념)
 
-• Figure: 전체 창·액자·스케치북(제목, 범례, 컬러바, 여러 Axes를 담는 컨테이너)
-• Axes: 실제 데이터가 그려지는 좌표 공간(1개의 Figure 안에 여러 개 배치 가능) [1] (https://recipesds.tistory.com/entry/Matplotlib%EC%9D%98-Figure%EC%99%80-Axes%EC%9D%98-%EC%9D%98%EB%AF%B8-%EC%83%81%EC%8B%9D), [2] (https://blog.naver.com/icbanq/222973804100?viewType=pc), [3] (https://compmath.korea.ac.kr/python/Visualization.html), [4] (https://dataengineerstudy.tistory.com/33), [5] (https://velog.io/@regista/Matplotlib%EC%97%90%EC%84%9C-Figure%EC%99%80-Axes-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-Basic)
-더 자세한 속성이나 레이아웃 구성은 Matplotlib의 Figure와 Axes의 의미 (Tistory)나 pyplot의 기본 함수 figure() 사용법 (Tistory)에서 확인할 수 있습니다. [1] (https://recipesds.tistory.com/entry/Matplotlib%EC%9D%98-Figure%EC%99%80-Axes%EC%9D%98-%EC%9D%98%EB%AF%B8-%EC%83%81%EC%8B%9D), [2] (https://lifelong-education-dr-kim.tistory.com/entry/Matplotlib-%EB%AA%A8%EB%93%88%EC%9D%B8-pyplot%EC%9D%98-%EA%B8%B0%EB%B3%B8-%ED%95%A8%EC%88%98-figure%EC%9D%98-%EC%82%AC%EC%9A%A9)
+* Figure: 전체 창·액자·스케치북(제목, 범례, 컬러바, 여러 Axes를 담는 컨테이너)
+* Axes: 실제 데이터가 그려지는 좌표 공간(1개의 Figure 안에 여러 개 배치 가능)
