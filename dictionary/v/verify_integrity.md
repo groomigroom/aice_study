@@ -27,8 +27,11 @@ result = pd.concat([df1, df2], verify_integrity=True)
 ```
 
 # 보안 및 파일 처리에서의 verify integrity (파일 변조 확인)
-
-네트워크로 다운로드한 파일이나 외부 패키지가 전송 도중 손상되거나 해커에 의해 변조되지 않았는지 확인하는 보안 절차를 의미합니다. [1] (https://translate.google.com/translate?u=https://www.endorlabs.com/learn/what-is-package-integrity-definition-and-best-practices&hl=ko&sl=en&tl=ko&client=sge), [2] (https://translate.google.com/translate?u=https://thepythoncode.com/article/verify-downloaded-files-with-checksum-in-python&hl=ko&sl=en&tl=ko&client=sge)
-• 해시(Hash) 값을 비교합니다. 원본 파일에서 추출한 고유 암호화 값(SHA-256, MD5 등)과 내가 받은 파일의 해시값이 일치하는지 대조합니다. [1] (https://www.geeksforgeeks.org/python/verify-integrity-of-files-using-digest-in-python/), [2] (https://translate.google.com/translate?u=https://ramanantechpro.medium.com/building-a-file-integrity-checker-in-python-fe259ad157a0&hl=ko&sl=en&tl=ko&client=sge)
+```
+네트워크로 다운로드한 파일이나 외부 패키지가 전송 도중 손상되거나
+해커에 의해 변조되지 않았는지 확인하는 보안 절차를 의미합니다.
+```
+* 해시(Hash) 값을 비교합니다. 원본 파일에서 추출한 고유 암호화 값(SHA-256, MD5 등)과<br>
+내가 받은 파일의 해시값이 일치하는지 대조합니다.
 • hashlib 모듈을 주로 활용합니다. 파이썬 기본 라이브러리인 hashlib으로 파일의 체크섬(Checksum)을 계산해 원본과 단 1바이트라도 다르면 오류가 있음을 감지합니다. [1] (https://translate.google.com/translate?u=https://docs.pypi.org/using-pypi/package-security/package-integrity/&hl=ko&sl=en&tl=ko&client=sge), [2] (https://www.geeksforgeeks.org/python/verify-integrity-of-files-using-digest-in-python/)
 • 패키지 설치 시에도 적용됩니다. pip으로 라이브러리를 설치할 때 PyPI 무결성 가이드에 명시된 체크섬을 확인해 악성 코드가 삽입된 패키지를 걸러냅니다. [1] (https://translate.google.com/translate?u=https://www.endorlabs.com/learn/what-is-package-integrity-definition-and-best-practices&hl=ko&sl=en&tl=ko&client=sge), [2] (https://translate.google.com/translate?u=https://docs.pypi.org/using-pypi/package-security/package-integrity/&hl=ko&sl=en&tl=ko&client=sge)
