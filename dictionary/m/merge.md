@@ -17,13 +17,13 @@ pd.merge(df1, df2, left_index=True, right_on='user_id')
 (해석: df1의 인덱스와 df2의 'user_id' 컬럼 값이 같은 행끼리 합쳐라)
 * 양쪽 모두 인덱스를 기준으로 합칠 때<br>
 left_index=True와 right_index=True를 함께 씁니다.
-python
+```python
 pd.merge(df1, df2, left_index=True, right_index=True)
-코드를 사용할 때는 주의가 필요합니다.
+```
 (해석: df1과 df2의 인덱스가 같은 행끼리 합쳐라 — df1.join(df2)와 결과가 같습니다)
 
-주의할 점
+# 주의할 점
 
-• 기본값은 left_index=False입니다.
-• left_index=True를 쓰면서 동시에 left_on='컬럼명'을 지정하면 기준이 충돌하여 에러가 발생하므로 둘 중 하나만 사용해야 합니다.
-병합하려는 두 데이터프레임의 인덱스와 컬럼 구조나 작성 중인 코드를 알려주시면, 상황에 맞는 정확한 merge 코드를 짜드릴 수 있습니다.
+* 기본값은 left_index=False입니다.
+* left_index=True를 쓰면서 동시에 left_on='컬럼명'을 지정하면 기준이 충돌하여 에러가 발생하므로 둘 중 하나만 사용해야 합니다.
+
