@@ -14,13 +14,13 @@ pandas.concat 공식 문서를 비롯한 set_index(), reindex() 등의 메서드
 
 * True 설정 시 중복을 차단합니다. 결합된 결과물의 인덱스(또는 axis=1일 때 컬럼명)에 중복된 값이<br>
 하나라도 있으면 ValueError를 발생시켜 실행을 중단합니다. 
-• 성능 저하를 주의해야 합니다. 데이터의 크기가 클 경우 중복 여부를 일일이 대조하는 과정에서 추가적인 연산 비용이 발생합니다. [1] (https://pandas.pydata.org/docs/reference/api/pandas.concat.html)
-python
+* 성능 저하를 주의해야 합니다. 데이터의 크기가 클 경우 중복 여부를 일일이 대조하는 과정에서 추가적인 연산 비용이 발생합니다.
+```python
 import pandas as pd
 
 df1 = pd.DataFrame({'A': [1, 2]}, index=['a', 'b'])
 df2 = pd.DataFrame({'A': [3, 4]}, index=['b', 'c'])  # 인덱스 'b' 중복
-
+```
 # 중복된 인덱스가 있으므로 ValueError 발생
 result = pd.concat([df1, df2], verify_integrity=True)
 코드를 사용할 때는 주의가 필요합니다.
