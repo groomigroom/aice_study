@@ -8,6 +8,7 @@ sns.catplot(y='airline', x='price', col='class', data=df)
 범주형 데이터와 수치형 데이터의 관계를 시각화할 수 있는 그래프입니다.
 ```
 -------------
+# 범주형 데이터와 수치형 데이터
 범주형 데이터는 대상을 특정 그룹이나 항목으로 나누는 데이터이고, 수치형 데이터는 크기나 양을 숫자로 측정해 계산이 가능한 데이터예요. [1] (https://m.blog.naver.com/cslee_official/222207347506), [2] (https://thebook.io/080217/0139/), [3] (https://bekoinny.tistory.com/69)
 
 1. 범주형 데이터 (Categorical / 질적 데이터)
