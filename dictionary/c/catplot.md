@@ -25,15 +25,15 @@ sns.catplot(y='airline', x='price', col='class', data=df)
 
 # 수치형 데이터 (Numerical / 양적 데이터)
 
-숫자 형태로 측정되며, 평균이나 합계 같은 수학적 계산이 의미 있는 데이터예요. [1] (https://m.blog.naver.com/cslee_official/222207347506), [2] (https://leedakyeong.tistory.com/entry/%EC%88%98%EC%B9%98%ED%98%95-%EC%9E%90%EB%A3%8Cnumerical-data%EC%99%80-%EB%B2%94%EC%A3%BC%ED%98%95-%EC%9E%90%EB%A3%8Ccategorical-data), [3] (https://bekoinny.tistory.com/69)
-• 이산형(Discrete): 셀 수 있는 정수 단위로 떨어지는 데이터예요.
-	• 예시: 방문객 수, 판매 개수, 사고 건수 [1] (https://m.blog.naver.com/cslee_official/222207347506), [2] (https://leedakyeong.tistory.com/entry/%EC%88%98%EC%B9%98%ED%98%95-%EC%9E%90%EB%A3%8Cnumerical-data%EC%99%80-%EB%B2%94%EC%A3%BC%ED%98%95-%EC%9E%90%EB%A3%8Ccategorical-data)
-• 연속형(Continuous): 측정 단위를 더 잘게 쪼갤 수 있어 값이 끊어지지 않고 이어지는 데이터예요.
-	• 예시: 키, 몸무게, 온도, 시간 [1] (https://m.blog.naver.com/cslee_official/222207347506), [2] (https://leedakyeong.tistory.com/entry/%EC%88%98%EC%B9%98%ED%98%95-%EC%9E%90%EB%A3%8Cnumerical-data%EC%99%80-%EB%B2%94%EC%A3%BC%ED%98%95-%EC%9E%90%EB%A3%8Ccategorical-data)
+* 숫자 형태로 측정되며, 평균이나 합계 같은 수학적 계산이 의미 있는 데이터예요.
+	* 예시: 방문객 수, 판매 개수, 사고 건수
+* 연속형(Continuous): 측정 단위를 더 잘게 쪼갤 수 있어 값이 끊어지지 않고 이어지는 데이터예요.
+	* 예시: 키, 몸무게, 온도, 시간
 
 # 활용과 분석 차이
 
-• 범주형 데이터: 빈도수나 비율을 세고, 막대그래프나 최빈값으로 요약하기 좋아요. 머신러닝에서는 인코딩(원-핫 인코딩, 라벨 매핑 등)을 거쳐 다루는 경우가 많아요.
+* 범주형 데이터: 빈도수나 비율을 세고, 막대그래프나 최빈값으로 요약하기 좋아요.<br>
+머신러닝에서는 인코딩(원-핫 인코딩, 라벨 매핑 등)을 거쳐 다루는 경우가 많아요.
 • 수치형 데이터: 평균, 표준편차, 상관관계 등을 계산하고, 히스토그램이나 산점도로 분포와 관계를 보기 좋아요.
 • 참고: 같은 정보라도 어떻게 측정하느냐에 따라 달라질 수 있어요. 예를 들어 '나이(24세)'는 수치형이지만, '20대'처럼 구간으로 묶으면 범주형으로 바뀝니다. [1] (https://metricgate.com/blogs/ko/categorical-vs-numerical-data-types/), [2] (https://www.youtube.com/watch?v=u0B5qhsoMzg), [3] (https://velog.io/@ili0820/%EB%B2%94%EC%A3%BC%ED%98%95-%EC%9E%90%EB%A3%8CCategorical-dataQualitative-data), [4] (https://www.reddit.com/r/explainlikeimfive/comments/1cjaj3h/eli5_difference_between_categorical_and/?tl=ko), [5] (https://soy3on.tistory.com/142)
 어떤 맥락에서 이 개념을 보고 계신지 알려주시면 설명을 더 맞춰드릴 수 있어요:
