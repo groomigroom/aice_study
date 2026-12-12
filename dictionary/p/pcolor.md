@@ -16,7 +16,6 @@
 
 # 주요 차이점 비교
 
-
 구분	matplotlib.pyplot.pcolor()	seaborn.heatmap()
 컬러바(범례)	자동 생성 안 됨 (plt.colorbar() 별도 호출)	자동 생성
 셀 내부 수치 표시	직접 반복문과 plt.text()로 좌표를 지정해 입력	annot=True 옵션 하나로 자동 표시
