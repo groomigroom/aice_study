@@ -1,16 +1,22 @@
-파이썬 pandas의 merge() 함수에서 left_index=True는 왼쪽 데이터프레임의 '행 인덱스(Index)'를 병합 기준(Key)으로 사용하겠다는 의미입니다.
-보통 merge()는 on='컬럼명'처럼 양쪽 데이터프레임의 특정 열(Column)을 기준으로 합치지만, 기준이 되는 값이 컬럼이 아니라 인덱스에 들어 있을 때 이 옵션을 사용합니다.
+```
+파이썬 pandas의 merge() 함수에서 left_index=True는
+왼쪽 데이터프레임의 '행 인덱스(Index)'를 병합 기준(Key)으로
+사용하겠다는 의미입니다.
+보통 merge()는 on='컬럼명'처럼 양쪽 데이터프레임의
+특정 열(Column)을 기준으로 합치지만,
+기준이 되는 값이 컬럼이 아니라 인덱스에 들어 있을 때 이 옵션을 사용합니다.
+```
 
-주요 사용 패턴
+# 주요 사용 패턴
 
-1. 왼쪽은 인덱스, 오른쪽은 일반 컬럼을 기준으로 합칠 때
-	• left_index=True와 right_on='컬럼명'을 함께 씁니다.
-python
+* 왼쪽은 인덱스, 오른쪽은 일반 컬럼을 기준으로 합칠 때<br>
+left_index=True와 right_on='컬럼명'을 함께 씁니다.
+```python
 pd.merge(df1, df2, left_index=True, right_on='user_id')
-코드를 사용할 때는 주의가 필요합니다.
+```
 (해석: df1의 인덱스와 df2의 'user_id' 컬럼 값이 같은 행끼리 합쳐라)
-2. 양쪽 모두 인덱스를 기준으로 합칠 때
-	• left_index=True와 right_index=True를 함께 씁니다.
+* 양쪽 모두 인덱스를 기준으로 합칠 때<br>
+left_index=True와 right_index=True를 함께 씁니다.
 python
 pd.merge(df1, df2, left_index=True, right_index=True)
 코드를 사용할 때는 주의가 필요합니다.
