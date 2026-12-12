@@ -1,4 +1,4 @@
-```
-import seaborn as sns하고 나서
+```python
+import seaborn as sns
 sns.catplot(y='airline')
 ```
