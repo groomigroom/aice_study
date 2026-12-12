@@ -1,4 +1,8 @@
-loc는 파이썬의 pandas 라이브러리에서 데이터프레임(DataFrame)의 행이나 열을 '라벨(이름)' 또는 '불리언(참/거짓) 조건'으로 선택·조회·수정할 때 쓰는 인덱서(indexer)로, location(위치/라벨 위치)의 약자예요. [1] (https://bigdaheta.tistory.com/41), [2] (https://wikidocs.net/229370), [3] (https://coduking.tistory.com/entry/Python-Pandas-DataFrame-%ED%95%A8%EC%88%98-loc-iloc), [4] (https://www.youtube.com/watch?v=dl4PHaPXFW4)
+```
+loc는 파이썬의 pandas 라이브러리에서 데이터프레임(DataFrame)의
+행이나 열을 '라벨(이름)' 또는 '불리언(참/거짓) 조건'으로 선택·조회·수정할 때
+쓰는 인덱서(indexer)로, location(위치/라벨 위치)의 약자예요. 
+```
 
 기본 문법
 
