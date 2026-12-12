@@ -1,6 +1,6 @@
-plt.pie()에서 autopct='%.1f%%'는 각 부채꼴(조각)의 비율을 소수점 첫째 자리까지 반올림한 뒤 뒤에 % 기호를 붙여 표시하라는 뜻입니다. [1] (https://wikidocs.net/92114), [2] (https://thebook.io/007029/0142/), [3] (https://www.reddit.com/r/learnpython/comments/gq7jot/autopct_in_matplotlibpyplot/?tl=ko)
+plt.pie()에서 autopct='%.1f%%'는 각 부채꼴(조각)의 비율을 소수점 첫째 자리까지 반올림한 뒤 뒤에 % 기호를 붙여 표시하라는 뜻입니다.
 
-조각별 의미
+# 조각별 의미
 
 • autopct: 각 영역의 비율을 자동 계산해 표시할 서식을 정하는 옵션입니다.
 • %: 서식 지정자(포매팅)의 시작을 알립니다.
