@@ -20,12 +20,13 @@ import pandas as pd
 
 df1 = pd.DataFrame({'A': [1, 2]}, index=['a', 'b'])
 df2 = pd.DataFrame({'A': [3, 4]}, index=['b', 'c'])  # 인덱스 'b' 중복
-```
-# 중복된 인덱스가 있으므로 ValueError 발생
-result = pd.concat([df1, df2], verify_integrity=True)
-코드를 사용할 때는 주의가 필요합니다.
 
-2. 보안 및 파일 처리에서의 verify integrity (파일 변조 확인)
+# 중복된 인덱스가 있으므로 ValueError 발생
+
+result = pd.concat([df1, df2], verify_integrity=True)
+```
+
+# 보안 및 파일 처리에서의 verify integrity (파일 변조 확인)
 
 네트워크로 다운로드한 파일이나 외부 패키지가 전송 도중 손상되거나 해커에 의해 변조되지 않았는지 확인하는 보안 절차를 의미합니다. [1] (https://translate.google.com/translate?u=https://www.endorlabs.com/learn/what-is-package-integrity-definition-and-best-practices&hl=ko&sl=en&tl=ko&client=sge), [2] (https://translate.google.com/translate?u=https://thepythoncode.com/article/verify-downloaded-files-with-checksum-in-python&hl=ko&sl=en&tl=ko&client=sge)
 • 해시(Hash) 값을 비교합니다. 원본 파일에서 추출한 고유 암호화 값(SHA-256, MD5 등)과 내가 받은 파일의 해시값이 일치하는지 대조합니다. [1] (https://www.geeksforgeeks.org/python/verify-integrity-of-files-using-digest-in-python/), [2] (https://translate.google.com/translate?u=https://ramanantechpro.medium.com/building-a-file-integrity-checker-in-python-fe259ad157a0&hl=ko&sl=en&tl=ko&client=sge)
