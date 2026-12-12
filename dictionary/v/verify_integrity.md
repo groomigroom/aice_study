@@ -10,8 +10,10 @@
 데이터프레임을 병합하거나 인덱스를 재설정할 때 새로 만들어지는 축에 중복된 값이 있는지 검사하는 불리언(Boolean) 매개변수입니다.
 pandas.concat 공식 문서를 비롯한 set_index(), reindex() 등의 메서드에서 지원합니다.
 ```
-• 기본값은 False입니다. 별도로 지정하지 않으면 인덱스가 중복되더라도 에러 없이 그대로 데이터를 합치거나 변환합니다. [1] (https://pandas.pydata.org/docs/reference/api/pandas.concat.html)
-• True 설정 시 중복을 차단합니다. 결합된 결과물의 인덱스(또는 axis=1일 때 컬럼명)에 중복된 값이 하나라도 있으면 ValueError를 발생시켜 실행을 중단합니다. [1] (https://kwater.tistory.com/153), [2] (https://pandas.pydata.org/docs/reference/api/pandas.concat.html)
+* 기본값은 False입니다. 별도로 지정하지 않으면 인덱스가 중복되더라도 에러 없이 그대로 데이터를 합치거나 변환합니다.
+
+* True 설정 시 중복을 차단합니다. 결합된 결과물의 인덱스(또는 axis=1일 때 컬럼명)에 중복된 값이<br>
+하나라도 있으면 ValueError를 발생시켜 실행을 중단합니다. 
 • 성능 저하를 주의해야 합니다. 데이터의 크기가 클 경우 중복 여부를 일일이 대조하는 과정에서 추가적인 연산 비용이 발생합니다. [1] (https://pandas.pydata.org/docs/reference/api/pandas.concat.html)
 python
 import pandas as pd
