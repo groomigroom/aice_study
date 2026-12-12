@@ -4,18 +4,18 @@ plt.figure()는 그래프가 담기는 최상위 창(도화지·액자)인 Figur
 그 안에 들어가는 Axes(축·플롯 영역)에 그려집니다.
 ```
 
-핵심 역할
+# 핵심 역할
 
-• 새 도화지 생성: 호출할 때마다 새 Figure 인스턴스를 만들고, 이미 만든 번호나 이름을 넘기면 해당 창을 다시 선택해 이어서 편집할 수 있습니다.
-• 전체 그림 속성 제어: 창 크기, 해상도, 배경색 등 그래프 바깥쪽(컨테이너) 설정을 다룹니다.
-• 여러 창 분리: 한 번에 독립된 그래프 창 여러 개를 띄우거나 관리할 때 기준이 됩니다. [1] (https://kongdols-room.tistory.com/99), [2] (https://ctkim.tistory.com/entry/Matplotlib-%EA%B0%95%EC%A2%8C-%E2%80%93-4-Matplotlib%EC%9D%98-Figure%EC%99%80-Subplot-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-%EB%B3%B5%EC%9E%A1%ED%95%9C-%EA%B7%B8%EB%9E%98%ED%94%84-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0), [3] (https://lifelong-education-dr-kim.tistory.com/entry/Matplotlib-%EB%AA%A8%EB%93%88%EC%9D%B8-pyplot%EC%9D%98-%EA%B8%B0%EB%B3%B8-%ED%95%A8%EC%88%98-figure%EC%9D%98-%EC%82%AC%EC%9A%A9), [4] (https://blog.naver.com/icbanq/222973804100?viewType=pc), [5] (https://compmath.korea.ac.kr/python/Visualization.html), [6] (https://docs.kanaries.net/ko/topics/Matplotlib/pyplot-figure)
+* 새 도화지 생성: 호출할 때마다 새 Figure 인스턴스를 만들고, 이미 만든 번호나 이름을 넘기면 해당 창을 다시 선택해 이어서 편집할 수 있습니다.
+* 전체 그림 속성 제어: 창 크기, 해상도, 배경색 등 그래프 바깥쪽(컨테이너) 설정을 다룹니다.
+* 여러 창 분리: 한 번에 독립된 그래프 창 여러 개를 띄우거나 관리할 때 기준이 됩니다.
 
-자주 쓰는 인자
+# 자주 쓰는 인자
 
-• figsize=(가로, 세로): 인치(inch) 단위 크기
-• dpi: 해상도(기본값 100)
-• num: 그림 번호 또는 식별 이름
-• facecolor, edgecolor, frameon: 배경색, 테두리 색, 테두리 표시 여부 [1] (https://compmath.korea.ac.kr/python/Visualization.html), [2] (https://kongdols-room.tistory.com/99), [3] (https://lifelong-education-dr-kim.tistory.com/entry/Matplotlib-%EB%AA%A8%EB%93%88%EC%9D%B8-pyplot%EC%9D%98-%EA%B8%B0%EB%B3%B8-%ED%95%A8%EC%88%98-figure%EC%9D%98-%EC%82%AC%EC%9A%A9)
+* figsize=(가로, 세로): 인치(inch) 단위 크기
+* dpi: 해상도(기본값 100)
+* num: 그림 번호 또는 식별 이름
+* facecolor, edgecolor, frameon: 배경색, 테두리 색, 테두리 표시 여부 [1] (https://compmath.korea.ac.kr/python/Visualization.html), [2] (https://kongdols-room.tistory.com/99), [3] (https://lifelong-education-dr-kim.tistory.com/entry/Matplotlib-%EB%AA%A8%EB%93%88%EC%9D%B8-pyplot%EC%9D%98-%EA%B8%B0%EB%B3%B8-%ED%95%A8%EC%88%98-figure%EC%9D%98-%EC%82%AC%EC%9A%A9)
 
 사용 예시
 
