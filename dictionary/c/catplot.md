@@ -16,11 +16,12 @@ sns.catplot(y='airline', x='price', col='class', data=df)
 ```
 # 범주형 데이터 (Categorical / 질적 데이터)
 
-관측 결과를 여러 범주나 항목으로 구분한 값으로, 사칙연산(더하기·빼기 등)을 해도 크기나 양의 의미가 생기지 않아요. [1] (https://wikidocs.net/223568), [2] (https://leedakyeong.tistory.com/entry/%EC%88%98%EC%B9%98%ED%98%95-%EC%9E%90%EB%A3%8Cnumerical-data%EC%99%80-%EB%B2%94%EC%A3%BC%ED%98%95-%EC%9E%90%EB%A3%8Ccategorical-data), [3] (https://m.blog.naver.com/cslee_official/222207347506)
-• 명목형(Nominal): 범주 간에 순서나 우위가 없는 데이터예요.
-	• 예시: 혈액형(A, B, O, AB), 성별, 지역, MBTI [1] (https://wikidocs.net/216451), [2] (https://velog.io/@ili0820/%EB%B2%94%EC%A3%BC%ED%98%95-%EC%9E%90%EB%A3%8CCategorical-dataQualitative-data), [3] (https://m.blog.naver.com/cslee_official/222207347506), [4] (https://leedakyeong.tistory.com/entry/%EC%88%98%EC%B9%98%ED%98%95-%EC%9E%90%EB%A3%8Cnumerical-data%EC%99%80-%EB%B2%94%EC%A3%BC%ED%98%95-%EC%9E%90%EB%A3%8Ccategorical-data)
-• 순서형(Ordinal): 범주 사이에 순서나 등급은 있지만, 간격이 일정하다고 단정하기 어려운 데이터예요.
-	• 예시: 학점(A+, A, B), 만족도(매우 만족·만족·불만족), 경기 메달 순위 [1] (https://m.blog.naver.com/cslee_official/222207347506), [2] (https://wikidocs.net/223568), [3] (https://wikidocs.net/216451), [4] (https://leedakyeong.tistory.com/entry/%EC%88%98%EC%B9%98%ED%98%95-%EC%9E%90%EB%A3%8Cnumerical-data%EC%99%80-%EB%B2%94%EC%A3%BC%ED%98%95-%EC%9E%90%EB%A3%8Ccategorical-data)
+관측 결과를 여러 범주나 항목으로 구분한 값으로, 사칙연산(더하기·빼기 등)을 해도 크기나 양의 의미가 생기지 않아요.
+
+* 명목형(Nominal): 범주 간에 순서나 우위가 없는 데이터예요.
+	* 예시: 혈액형(A, B, O, AB), 성별, 지역, MBTI
+* 순서형(Ordinal): 범주 사이에 순서나 등급은 있지만, 간격이 일정하다고 단정하기 어려운 데이터예요.
+	* 예시: 학점(A+, A, B), 만족도(매우 만족·만족·불만족), 경기 메달 순위
 
 # 수치형 데이터 (Numerical / 양적 데이터)
 
