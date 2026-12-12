@@ -1,4 +1,9 @@
-파이썬에서 verify integrity(무결성 검증)는 데이터가 중복되거나 손상, 변조되지 않고 올바른 상태를 유지하는지 확인하는 기능이나 절차를 뜻합니다. 파이썬에서는 주로 데이터 분석 라이브러리(Pandas)의 옵션으로 쓰이거나 파일 및 패키지의 해시값 검증 맥락에서 사용됩니다. [1] (https://pandas.pydata.org/docs/reference/api/pandas.concat.html), [2] (https://translate.google.com/translate?u=https://www.endorlabs.com/learn/what-is-package-integrity-definition-and-best-practices&hl=ko&sl=en&tl=ko&client=sge), [3] (https://www.aib.vote/class/dictionary/integrity-verification)
+```
+파이썬에서 verify integrity(무결성 검증)는 데이터가 중복되거나 손상,
+변조되지 않고 올바른 상태를 유지하는지 확인하는 기능이나 절차를 뜻합니다.
+파이썬에서는 주로 데이터 분석 라이브러리(Pandas)의 옵션으로 쓰이거나
+파일 및 패키지의 해시값 검증 맥락에서 사용됩니다.
+```
 
 1. Pandas에서의 verify_integrity (인덱스 중복 검사)
 
