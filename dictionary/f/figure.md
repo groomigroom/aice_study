@@ -15,11 +15,11 @@ plt.figure()는 그래프가 담기는 최상위 창(도화지·액자)인 Figur
 * figsize=(가로, 세로): 인치(inch) 단위 크기
 * dpi: 해상도(기본값 100)
 * num: 그림 번호 또는 식별 이름
-* facecolor, edgecolor, frameon: 배경색, 테두리 색, 테두리 표시 여부 [1] (https://compmath.korea.ac.kr/python/Visualization.html), [2] (https://kongdols-room.tistory.com/99), [3] (https://lifelong-education-dr-kim.tistory.com/entry/Matplotlib-%EB%AA%A8%EB%93%88%EC%9D%B8-pyplot%EC%9D%98-%EA%B8%B0%EB%B3%B8-%ED%95%A8%EC%88%98-figure%EC%9D%98-%EC%82%AC%EC%9A%A9)
+* facecolor, edgecolor, frameon: 배경색, 테두리 색, 테두리 표시 여부
 
-사용 예시
+# 사용 예시
 
-python
+```python
 import matplotlib.pyplot as plt
 
 # 1. 빈 Figure만 만들고 서브플롯을 직접 추가하는 방식
@@ -31,7 +31,7 @@ ax.plot([1, 2, 3], [2, 4, 1])
 fig, ax = plt.subplots(figsize=(8, 4))
 ax.plot([1, 2, 3], [2, 4, 1])
 코드를 사용할 때는 주의가 필요합니다.
-
+```
 Figure vs Axes (비슷하게 헷갈리는 개념)
 
 • Figure: 전체 창·액자·스케치북(제목, 범례, 컬러바, 여러 Axes를 담는 컨테이너)
