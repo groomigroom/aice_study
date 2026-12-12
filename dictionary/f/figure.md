@@ -1,24 +1,35 @@
-파이썬에서 verify integrity(무결성 검증)는 데이터가 중복되거나 손상, 변조되지 않고 올바른 상태를 유지하는지 확인하는 기능이나 절차를 뜻합니다. 파이썬에서는 주로 데이터 분석 라이브러리(Pandas)의 옵션으로 쓰이거나 파일 및 패키지의 해시값 검증 맥락에서 사용됩니다. [1] (https://pandas.pydata.org/docs/reference/api/pandas.concat.html), [2] (https://translate.google.com/translate?u=https://www.endorlabs.com/learn/what-is-package-integrity-definition-and-best-practices&hl=ko&sl=en&tl=ko&client=sge), [3] (https://www.aib.vote/class/dictionary/integrity-verification)
+plt.figure()는 그래프가 담기는 최상위 창(도화지·액자)인 Figure 객체를 새로 만들고, 이를 현재 활성화된 그림으로 지정하는 함수입니다. 실제 선·막대 같은 데이터는 Figure 자체가 아니라 그 안에 들어가는 Axes(축·플롯 영역)에 그려집니다. [1] (https://blog.naver.com/icbanq/222973804100?viewType=pc), [2] (https://compmath.korea.ac.kr/python/Visualization.html), [3] (https://docs.kanaries.net/ko/topics/Matplotlib/pyplot-figure), [4] (https://dataengineerstudy.tistory.com/33), [5] (https://velog.io/@regista/Matplotlib%EC%97%90%EC%84%9C-Figure%EC%99%80-Axes-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-Basic)
 
-1. Pandas에서의 verify_integrity (인덱스 중복 검사)
+핵심 역할
 
-데이터프레임을 병합하거나 인덱스를 재설정할 때 새로 만들어지는 축에 중복된 값이 있는지 검사하는 불리언(Boolean) 매개변수입니다. pandas.concat 공식 문서를 비롯한 set_index(), reindex() 등의 메서드에서 지원합니다. [1] (https://pandas.pydata.org/docs/reference/api/pandas.concat.html)
-• 기본값은 False입니다. 별도로 지정하지 않으면 인덱스가 중복되더라도 에러 없이 그대로 데이터를 합치거나 변환합니다. [1] (https://pandas.pydata.org/docs/reference/api/pandas.concat.html)
-• True 설정 시 중복을 차단합니다. 결합된 결과물의 인덱스(또는 axis=1일 때 컬럼명)에 중복된 값이 하나라도 있으면 ValueError를 발생시켜 실행을 중단합니다. [1] (https://kwater.tistory.com/153), [2] (https://pandas.pydata.org/docs/reference/api/pandas.concat.html)
-• 성능 저하를 주의해야 합니다. 데이터의 크기가 클 경우 중복 여부를 일일이 대조하는 과정에서 추가적인 연산 비용이 발생합니다. [1] (https://pandas.pydata.org/docs/reference/api/pandas.concat.html)
+• 새 도화지 생성: 호출할 때마다 새 Figure 인스턴스를 만들고, 이미 만든 번호나 이름을 넘기면 해당 창을 다시 선택해 이어서 편집할 수 있습니다.
+• 전체 그림 속성 제어: 창 크기, 해상도, 배경색 등 그래프 바깥쪽(컨테이너) 설정을 다룹니다.
+• 여러 창 분리: 한 번에 독립된 그래프 창 여러 개를 띄우거나 관리할 때 기준이 됩니다. [1] (https://kongdols-room.tistory.com/99), [2] (https://ctkim.tistory.com/entry/Matplotlib-%EA%B0%95%EC%A2%8C-%E2%80%93-4-Matplotlib%EC%9D%98-Figure%EC%99%80-Subplot-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-%EB%B3%B5%EC%9E%A1%ED%95%9C-%EA%B7%B8%EB%9E%98%ED%94%84-%EA%B5%AC%EC%84%B1%ED%95%98%EA%B8%B0), [3] (https://lifelong-education-dr-kim.tistory.com/entry/Matplotlib-%EB%AA%A8%EB%93%88%EC%9D%B8-pyplot%EC%9D%98-%EA%B8%B0%EB%B3%B8-%ED%95%A8%EC%88%98-figure%EC%9D%98-%EC%82%AC%EC%9A%A9), [4] (https://blog.naver.com/icbanq/222973804100?viewType=pc), [5] (https://compmath.korea.ac.kr/python/Visualization.html), [6] (https://docs.kanaries.net/ko/topics/Matplotlib/pyplot-figure)
+
+자주 쓰는 인자
+
+• figsize=(가로, 세로): 인치(inch) 단위 크기
+• dpi: 해상도(기본값 100)
+• num: 그림 번호 또는 식별 이름
+• facecolor, edgecolor, frameon: 배경색, 테두리 색, 테두리 표시 여부 [1] (https://compmath.korea.ac.kr/python/Visualization.html), [2] (https://kongdols-room.tistory.com/99), [3] (https://lifelong-education-dr-kim.tistory.com/entry/Matplotlib-%EB%AA%A8%EB%93%88%EC%9D%B8-pyplot%EC%9D%98-%EA%B8%B0%EB%B3%B8-%ED%95%A8%EC%88%98-figure%EC%9D%98-%EC%82%AC%EC%9A%A9)
+
+사용 예시
+
 python
-import pandas as pd
+import matplotlib.pyplot as plt
 
-df1 = pd.DataFrame({'A': [1, 2]}, index=['a', 'b'])
-df2 = pd.DataFrame({'A': [3, 4]}, index=['b', 'c'])  # 인덱스 'b' 중복
+# 1. 빈 Figure만 만들고 서브플롯을 직접 추가하는 방식
+fig = plt.figure(figsize=(8, 4), dpi=120)
+ax = fig.add_subplot(1, 1, 1)
+ax.plot([1, 2, 3], [2, 4, 1])
 
-# 중복된 인덱스가 있으므로 ValueError 발생
-result = pd.concat([df1, df2], verify_integrity=True)
+# 2. 실무에서 Figure와 Axes를 한 번에 만들 때
+fig, ax = plt.subplots(figsize=(8, 4))
+ax.plot([1, 2, 3], [2, 4, 1])
 코드를 사용할 때는 주의가 필요합니다.
 
-2. 보안 및 파일 처리에서의 verify integrity (파일 변조 확인)
+Figure vs Axes (비슷하게 헷갈리는 개념)
 
-네트워크로 다운로드한 파일이나 외부 패키지가 전송 도중 손상되거나 해커에 의해 변조되지 않았는지 확인하는 보안 절차를 의미합니다. [1] (https://translate.google.com/translate?u=https://www.endorlabs.com/learn/what-is-package-integrity-definition-and-best-practices&hl=ko&sl=en&tl=ko&client=sge), [2] (https://translate.google.com/translate?u=https://thepythoncode.com/article/verify-downloaded-files-with-checksum-in-python&hl=ko&sl=en&tl=ko&client=sge)
-• 해시(Hash) 값을 비교합니다. 원본 파일에서 추출한 고유 암호화 값(SHA-256, MD5 등)과 내가 받은 파일의 해시값이 일치하는지 대조합니다. [1] (https://www.geeksforgeeks.org/python/verify-integrity-of-files-using-digest-in-python/), [2] (https://translate.google.com/translate?u=https://ramanantechpro.medium.com/building-a-file-integrity-checker-in-python-fe259ad157a0&hl=ko&sl=en&tl=ko&client=sge)
-• hashlib 모듈을 주로 활용합니다. 파이썬 기본 라이브러리인 hashlib으로 파일의 체크섬(Checksum)을 계산해 원본과 단 1바이트라도 다르면 오류가 있음을 감지합니다. [1] (https://translate.google.com/translate?u=https://docs.pypi.org/using-pypi/package-security/package-integrity/&hl=ko&sl=en&tl=ko&client=sge), [2] (https://www.geeksforgeeks.org/python/verify-integrity-of-files-using-digest-in-python/)
-• 패키지 설치 시에도 적용됩니다. pip으로 라이브러리를 설치할 때 PyPI 무결성 가이드에 명시된 체크섬을 확인해 악성 코드가 삽입된 패키지를 걸러냅니다. [1] (https://translate.google.com/translate?u=https://www.endorlabs.com/learn/what-is-package-integrity-definition-and-best-practices&hl=ko&sl=en&tl=ko&client=sge), [2] (https://translate.google.com/translate?u=https://docs.pypi.org/using-pypi/package-security/package-integrity/&hl=ko&sl=en&tl=ko&client=sge)
+• Figure: 전체 창·액자·스케치북(제목, 범례, 컬러바, 여러 Axes를 담는 컨테이너)
+• Axes: 실제 데이터가 그려지는 좌표 공간(1개의 Figure 안에 여러 개 배치 가능) [1] (https://recipesds.tistory.com/entry/Matplotlib%EC%9D%98-Figure%EC%99%80-Axes%EC%9D%98-%EC%9D%98%EB%AF%B8-%EC%83%81%EC%8B%9D), [2] (https://blog.naver.com/icbanq/222973804100?viewType=pc), [3] (https://compmath.korea.ac.kr/python/Visualization.html), [4] (https://dataengineerstudy.tistory.com/33), [5] (https://velog.io/@regista/Matplotlib%EC%97%90%EC%84%9C-Figure%EC%99%80-Axes-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-Basic)
+더 자세한 속성이나 레이아웃 구성은 Matplotlib의 Figure와 Axes의 의미 (Tistory)나 pyplot의 기본 함수 figure() 사용법 (Tistory)에서 확인할 수 있습니다. [1] (https://recipesds.tistory.com/entry/Matplotlib%EC%9D%98-Figure%EC%99%80-Axes%EC%9D%98-%EC%9D%98%EB%AF%B8-%EC%83%81%EC%8B%9D), [2] (https://lifelong-education-dr-kim.tistory.com/entry/Matplotlib-%EB%AA%A8%EB%93%88%EC%9D%B8-pyplot%EC%9D%98-%EA%B8%B0%EB%B3%B8-%ED%95%A8%EC%88%98-figure%EC%9D%98-%EC%82%AC%EC%9A%A9)
