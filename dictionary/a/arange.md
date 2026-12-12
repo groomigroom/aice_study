@@ -22,11 +22,7 @@ np.arange(start, stop, step, dtype=None)
 
 # range()와 핵심 차이
 
-• 자료형과 연산: np.arange()는 ndarray를 바로 만들어서 arr * 2 같은 벡터 연산이 편해요. range()는 반복 규칙만 가진 객체라 배열 연산에 바로 쓰기 어렵고 메모리 효율이 좋아요.
-• 소수점(float) 간격: np.arange()는 0.1, 0.5 같은 실수 간격을 지원하지만, range()는 정수만 지원해요. (실수 끝점 근처에서는 부동소수점 오차 때문에 np.linspace()가 더 깔끔할 때도 있어요.) [1] (https://wikidocs.net/263932), [2] (https://ex-em.com/ko/academy/Chapter2-AIalgorithm), [3] (https://thebook.io/007029/0253/), [4] (https://jimmy-ai.tistory.com/45), [5] (https://for-data-science.tistory.com/5)
-자세한 비교는 Jimmy AI의 np.arange 사용법 정리에서도 확인할 수 있어요. [1] (https://jimmy-ai.tistory.com/45)
-원하시는 방향에 맞춰 더 도와드릴게요:
-• 실수 간격·부동소수점 주의점 및 np.linspace와의 차이
-• 실전 활용 예제 (인덱싱, 그래프 x축 생성 등)
-• 다른 배열 생성 함수 (np.zeros, np.ones 등) 비교
-어떤 부분이 궁금하신가요?
+* 자료형과 연산: np.arange()는 ndarray를 바로 만들어서 arr * 2 같은 벡터 연산이 편해요.<br>
+range()는 반복 규칙만 가진 객체라 배열 연산에 바로 쓰기 어렵고 메모리 효율이 좋아요.
+* 소수점(float) 간격: np.arange()는 0.1, 0.5 같은 실수 간격을 지원하지만,<br>
+range()는 정수만 지원해요. (실수 끝점 근처에서는 부동소수점 오차 때문에 np.linspace()가 더 깔끔할 때도 있어요.)
