@@ -1,4 +1,8 @@
-plt.figure()는 그래프가 담기는 최상위 창(도화지·액자)인 Figure 객체를 새로 만들고, 이를 현재 활성화된 그림으로 지정하는 함수입니다. 실제 선·막대 같은 데이터는 Figure 자체가 아니라 그 안에 들어가는 Axes(축·플롯 영역)에 그려집니다. [1] (https://blog.naver.com/icbanq/222973804100?viewType=pc), [2] (https://compmath.korea.ac.kr/python/Visualization.html), [3] (https://docs.kanaries.net/ko/topics/Matplotlib/pyplot-figure), [4] (https://dataengineerstudy.tistory.com/33), [5] (https://velog.io/@regista/Matplotlib%EC%97%90%EC%84%9C-Figure%EC%99%80-Axes-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0-Basic)
+```
+plt.figure()는 그래프가 담기는 최상위 창(도화지·액자)인 Figure 객체를 새로 만들고,
+이를 현재 활성화된 그림으로 지정하는 함수입니다. 실제 선·막대 같은 데이터는 Figure 자체가 아니라
+그 안에 들어가는 Axes(축·플롯 영역)에 그려집니다.
+```
 
 핵심 역할
 
