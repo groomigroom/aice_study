@@ -10,7 +10,9 @@
 
 * plt.pcolor() (Matplotlib): 기본 시각화 라이브러리인 Matplotlib에서 제공하는 저수준(Low-level) 함수입니다.<br>
 2차원 배열의 각 셀 값을 사각형 격자(pseudocolor plot)로 채워 히트맵을 그립니다.
-• sns.heatmap() (Seaborn): Matplotlib을 기반으로 만들어진 통계 시각화 라이브러리 Seaborn의 고수준(High-level) 함수입니다. 데이터 분석(특히 상관계수 행렬이나 피벗 테이블)에 바로 쓰기 좋도록 편의 기능이 내장되어 있습니다. [1] (https://translate.google.com/translate?u=https://en.wikipedia.org/wiki/Heat_map&hl=ko&sl=en&tl=ko&client=sge), [2] (https://wikidocs.net/282434), [3] (https://rfriend.tistory.com/419)
+* sns.heatmap() (Seaborn): Matplotlib을 기반으로 만들어진 통계 시각화<br>
+라이브러리 Seaborn의 고수준(High-level) 함수입니다.<br>
+데이터 분석(특히 상관계수 행렬이나 피벗 테이블)에 바로 쓰기 좋도록 편의 기능이 내장되어 있습니다.
 
 # 주요 차이점 비교
 
