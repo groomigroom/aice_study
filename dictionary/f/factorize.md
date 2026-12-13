@@ -1,5 +1,8 @@
 # pd.factorize(df['airline'])[0].reshape(-1, 1)
-df['airline'] 같은 문자/범주형 열을 0, 1, 2… 같은 정수 코드로 바꾼 뒤, (행 개수, 1) 모양의 2차원 배열로 만드는 코드예요. [1] (https://velog.io/@jihyunko/%EB%B2%94%EC%A3%BC%ED%98%95-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EC%A0%84%EC%B2%98%EB%A6%AC), [2] (https://velog.io/@stand_hyo/Python-numpy%EC%97%90%EC%84%9C-reshape-11%EA%B0%80-%EB%AC%B4%EC%97%87%EC%9D%BC%EA%B9%8C), [3] (https://sikaleo.tistory.com/67)
+```
+df['airline'] 같은 문자/범주형 열을 0, 1, 2… 같은 정수 코드로 바꾼 뒤,
+(행 개수, 1) 모양의 2차원 배열로 만드는 코드예요.
+```
 
 조각별로 뜯어보기
 
