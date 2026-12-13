@@ -1,7 +1,8 @@
+```
 판다스의 pd.cut() 함수는 연속적인 숫자 데이터를 지정한 구간(bins)으로 나누어 범주형(카테고리) 데이터로 변환하는 함수입니다.
 작성하신 코드는 df['duration'] 열의 숫자 값들을 길이에 따라 'short', 'medium', 'long' 세 그룹으로 분류하는 역할을 합니다.
-
-코드 상세 해석
+```
+# 코드 상세 해석
 
 pd.cut(df['duration'], bins=[0, 5, 10, df['duration'].max()], labels=['short', 'medium', 'long'])
 1. df['duration'] (변환할 데이터)
@@ -18,7 +19,7 @@ pd.cut(df['duration'], bins=[0, 5, 10, df['duration'].max()], labels=['short', '
 	• 5 ~ 10 → 'medium'
 	• 10 ~ 최댓값 → 'long'
 
-주의할 점 (0값 처리)
+# 주의할 점 (0값 처리)
 
 기본 설정에서는 첫 번째 구간이 0 초과이므로, 만약 데이터에 0이 포함되어 있다면 구간에 속하지 못해 NaN(결측치)으로 처리됩니다. 0까지 첫 번째 구간에 포함하고 싶다면 include_lowest=True 옵션을 추가해야 합니다.
 python
