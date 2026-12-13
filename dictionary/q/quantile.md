@@ -6,13 +6,13 @@
 
 # 핵심 의미
 
-• q에 0과 1 사이의 소수(예: 0.25, 0.5, 0.75)를 넣어 그 비율 지점의 값을 계산합니다. [1] (https://labex.io/ko/tutorials/pandas-dataframe-quantile-method-68703), [2] (https://wikidocs.net/155537), [3] (https://freeworldhanne10.tistory.com/39)
-• 대표적인 기준:
-        • 0.0: 최솟값
-        • 0.25: 제1사분위수(Q1, 하위 25% 지점)
-        • 0.5: 제2사분위수(Q2, 중앙값·기본값)
-        • 0.75: 제3사분위수(Q3, 상위 25% 경계·하위 75% 지점)
-        • 1.0: 최댓값 [1] (https://star7sss.tistory.com/1052), [2] (https://seong6496.tistory.com/357), [3] (https://blog.eunsukim.me/posts/understanding-quantile-quartile-and-percentile), [4] (https://wikidocs.net/155537)
+* q에 0과 1 사이의 소수(예: 0.25, 0.5, 0.75)를 넣어 그 비율 지점의 값을 계산합니다. 
+* 대표적인 기준:
+        * 0.0: 최솟값
+        * 0.25: 제1사분위수(Q1, 하위 25% 지점)
+        * 0.5: 제2사분위수(Q2, 중앙값·기본값)
+        * 0.75: 제3사분위수(Q3, 상위 25% 경계·하위 75% 지점)
+        * 1.0: 최댓값
 
 # 사용 예시
 
