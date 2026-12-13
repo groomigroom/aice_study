@@ -20,6 +20,5 @@ b[2].append(99)  # 내부 리스트 공유: a와 b 둘 다 [3, 4, 99]로 바뀜
 
 # 주의할 점과 대안
 
-• 완전히 독립적인 복사(깊은 복사, Deep Copy)가 필요하면 copy 모듈의 deepcopy()를 사용해요 (from copy import deepcopy; c = deepcopy(a)).
-• pandas DataFrame / Series의 .copy()는 기본값이 deep=True라서, 파이썬 기본 리스트와 달리 기본적으로 깊은 복사를 수행해 원본과 독립된 사본을 만듭니다. [1] (https://www.inflearn.com/community/questions/1777612/%EC%96%95%EC%9D%80-%EB%B3%B5%EC%82%AC-shallow-copy-%EC%99%80-%EA%B9%8A%EC%9D%80-%EB%B3%B5%EC%82%AC-deep-copy-%EC%9D%98-%EC%B0%A8%EC%9D%B4), [2] (https://wikidocs.net/214904), [3] (https://www.youtube.com/watch?v=Bjsv-ip4Ruk&t=57)
-원본을 완전히 분리하고 싶은지 중첩 구조 여부와 함께 리스트·딕셔너리 같은 기본 자료형인지 pandas DataFrame인지 알려주시면, 상황에 맞는 정확한 복사 코드와 예시를 보여드릴게요.
+* 완전히 독립적인 복사(깊은 복사, Deep Copy)가 필요하면 copy 모듈의 deepcopy()를 사용해요 (from copy import deepcopy; c = deepcopy(a)).
+* pandas DataFrame / Series의 .copy()는 기본값이 deep=True라서, 파이썬 기본 리스트와 달리 기본적으로 깊은 복사를 수행해 원본과 독립된 사본을 만듭니다.
