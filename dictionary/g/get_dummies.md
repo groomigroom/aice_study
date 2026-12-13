@@ -8,8 +8,8 @@ pd.get_dummies(df['class'])는 데이터프레임 df의 class 컬럼에 있는 �
 
 df['class']에 'A', 'B', 'C'가 들어 있다면 대략 이런 표가 만들어집니다.
 
-| class | A   | B   |       C
-| ---   | --- | --- |
+| class | A   | B   | C   |
+| ---   | --- | --- | --- |
 | A     | 1   |        0        0
 | B     | 0   |        1        0
 | C     | 0   |        0        1
