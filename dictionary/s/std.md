@@ -8,19 +8,19 @@
 # 주요 사용법
 
 * NumPy (np.std): 배열의 표준편차를 구합니다.
-python
+```python
 import numpy as np
 
 arr = np.array([10, 20, 30, 40, 50])
 np.std(arr)  # 기본 ddof=0 (모표준편차 기준)
+```
+**pandas (`Series.std()`, `DataFrame.std()`)**: 열/행 단위로 표준편차를 계산합니다 [0.6.2, 0.6.3].
+```python
+import pandas as pd
 
-- **pandas (`Series.std()`, `DataFrame.std()`)**: 열/행 단위로 표준편차를 계산합니다 [0.6.2, 0.6.3].
-  ```python
-  import pandas as pd
-
-  s = pd.Series([2, 4, 4, 4, 5, 5, 7, 9])
-  s.std()  # 기본 ddof=1 (표본표준편차 기준) [0.6.2, 0.6.3]
-
+s = pd.Series([2, 4, 4, 4, 5, 5, 7, 9])
+s.std()  # 기본 ddof=1 (표본표준편차 기준) [0.6.2, 0.6.3]
+```
 # 꼭 알아둘 옵션 (ddof, axis)
 
 * ddof (자유도 보정값): 분모를 N - ddof로 계산합니다.
