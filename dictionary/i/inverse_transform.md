@@ -9,12 +9,12 @@
 
 # 주요 사용 사례 및 예시
 
-1. 데이터 스케일링 복원 (StandardScaler, MinMaxScaler 등)
-	• 변환 (transform): [100, 200, 300] → [-1.22, 0.0, 1.22] (표준화)
-	• 역변환 (inverse_transform): [-1.22, 0.0, 1.22] → [100, 200, 300] (원래 수치로 복구)
-2. 레이블 인코딩 복원 (LabelEncoder, OneHotEncoder 등)
-	• 변환 (transform): ['구', '름', '이'] → [0, 1, 2] (문자를 숫자로 매핑)
-	• 역변환 (inverse_transform): [0, 1, 2] → ['구', '름', '이'] (숫자를 원래 문자로 복구)
+## 데이터 스케일링 복원 (StandardScaler, MinMaxScaler 등)
+* 변환 (transform): [100, 200, 300] → [-1.22, 0.0, 1.22] (표준화)
+* 역변환 (inverse_transform): [-1.22, 0.0, 1.22] → [100, 200, 300] (원래 수치로 복구)
+## 레이블 인코딩 복원 (LabelEncoder, OneHotEncoder 등)
+* 변환 (transform): ['구', '름', '이'] → [0, 1, 2] (문자를 숫자로 매핑)
+* 역변환 (inverse_transform): [0, 1, 2] → ['구', '름', '이'] (숫자를 원래 문자로 복구)
 
 # 간단한 코드 예시
 
