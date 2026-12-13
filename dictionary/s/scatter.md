@@ -1,3 +1,4 @@
+# plt.scatter(x,y,color='r',s=20)#선 그래프 그리기plt.plot(x,coef_intercept,color='blue')#coef 값 그래프 내에 텍스트 삽입하기plt.text(7,20,'coef = %.0f'%reg.coef_[0], size = 12)
 제시된 코드는 파이썬의 시각화 라이브러리인 matplotlib.pyplot (plt)을 사용하여 산점도(실제 데이터 점)와 회귀선(직선)을 함께 그리고, 그래프 내부에 기울기(coef) 값을 텍스트로 표시하는 코드입니다.
 작성하신 코드가 주석과 한 줄로 붙어 있는데, 원래는 줄바꿈이 되어 있는 3개의 실행문입니다. 각 줄의 의미는 다음과 같습니다.
 
