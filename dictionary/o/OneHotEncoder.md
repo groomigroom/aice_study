@@ -35,11 +35,8 @@ df_OneHot = pd.DataFrame(encoder, columns = ["class_" + str(oh.categories_[0][i]
 
 만약 원본 df['class']에 ['First', 'Third', 'Second']가 들어있었다면, 최종 결과인 df_OneHot은 다음과 같은 표 형태로 만들어집니다.
 
-class_First	class_Second	class_Third
+| class_First | class_Second | class_Third |
+| --- | --- | --- |
 1.0	0.0	0.0
 0.0	0.0	1.0
 0.0	1.0	0.0
-
-이 코드와 관련하여 추가로 궁금한 점이 있으신가요? 예를 들어:
-원본 데이터프레임(df)과 합치는 방법 (pd.concat)판다스의 pd.get_dummies()와의 차이점코드 실행 중 발생한 오류 해결
-원하시는 내용을 말씀해 주시면 이어서 설명해 드리겠습니다!
