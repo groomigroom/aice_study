@@ -46,9 +46,9 @@ df['출발지'], df['도착지'] = zip(*df['flight'].apply(lambda x: flight(x)))
 
 |     | flight | 출발지 | 도착지 |
 | --- | --- | --- | --- |
-0        SEL-CJU        SEL        CJU
-1        PUS-NRT        PUS        NRT
-2        ICN-JFK        ICN        JFK
+| 0 | SEL-CJU | SEL | CJU
+| 1 | PUS-NRT | PUS | NRT
+| 2 | ICN-JFK | ICN | JFK
 
 
 요약 및 팁
