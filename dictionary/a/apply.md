@@ -26,9 +26,9 @@
 
 위 코드를 실행한 후에는 다음과 같이 route 열이 새롭게 생성됩니다.
 
-index        source_city        destination_city        route
-0        서울        부산        ('서울', '부산')
-1        인천        제주        ('인천', '제주')
+| index | source_city | destination_city | route |
+| 0 | 서울 | 부산 | ('서울', '부산') |
+| 1 | 인천 | 제주 | ('인천', '제주') |
 
 
 # 활용 팁
