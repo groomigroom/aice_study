@@ -1,7 +1,10 @@
 # pd.get_dummies(df['class'])
-pd.get_dummies(df['class'])는 데이터프레임 df의 class 컬럼에 있는 범주형 값을 고유한 값마다 별도의 열(더미 변수)로 나누고, 해당하면 1(또는 True), 아니면 0(또는 False)으로 표시하는 원-핫 인코딩 코드예요. [1] (https://mizykk.tistory.com/13), [2] (https://docs.kanaries.net/ko/topics/Pandas/pandas-get-dummies-python), [3] (https://jimmy-ai.tistory.com/263)
+```
+pd.get_dummies(df['class'])는 데이터프레임 df의 class 컬럼에 있는 범주형 값을 고유한 값마다 별도의 열(더미 변수)로 나누고,
+해당하면 1(또는 True), 아니면 0(또는 False)으로 표시하는 원-핫 인코딩 코드예요.
+```
 
-예시
+# 예시
 
 df['class']에 'A', 'B', 'C'가 들어 있다면 대략 이런 표가 만들어집니다.
 
@@ -11,7 +14,7 @@ B                0        1        0
 C                0        0        1
 
 
-꼭 알아둘 점
+# 꼭 알아둘 점
 
 • 원본 df는 안 바뀜: 결과만 새 DataFrame으로 반환하므로, 원본에 합치려면 pd.concat([df, pd.get_dummies(df['class'])], axis=1)처럼 이어 붙여야 해요. [1] (https://lucian-blog.tistory.com/49), [2] (https://jimmy-ai.tistory.com/263)
 • 자주 쓰는 옵션
