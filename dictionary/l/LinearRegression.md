@@ -67,7 +67,7 @@ print("예측:", model.predict([[5]])) # [11.]
 
 # 코드 예시로 한눈에 보기
 
-python
+```python
 from sklearn.linear_model import LinearRegression
 import numpy as np
 
@@ -80,6 +80,6 @@ model.fit(X, y)
 
 print("기울기 (coef_):", model.coef_)         # 출력: [5.]
 print("절편 (intercept_):", model.intercept_) # 출력: 50.0
-
-• 도출된 공식: \(\text{점수} = 5 \times \text{공부시간} + 50\)
-• 해석: 기본 점수는 50점(intercept_)이고, 1시간 공부할 때마다 점수가 5점(coef_)씩 오릅니다.
+```
+* 도출된 공식: $\(\text{점수} = 5 \times \text{공부시간} + 50\)$
+* 해석: 기본 점수는 50점(intercept_)이고, 1시간 공부할 때마다 점수가 5점(coef_)씩 오릅니다.
