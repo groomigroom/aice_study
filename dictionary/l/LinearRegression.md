@@ -44,6 +44,8 @@ print("예측:", model.predict([[5]])) # [11.]
 
 ------------------
 
+# coef_, intercept_
+
 파이썬 scikit-learn의 LinearRegression()에서 coef_는 직선의 기울기(가중치)를, intercept_는 y절편(편향)을 의미합니다.
 선형 회귀는 데이터를 가장 잘 설명하는 직선 식(\(y = wx + b\))을 찾는 모델인데, 여기서 학습된 결과값이 바로 이 두 속성에 저장됩니다.
 
