@@ -7,13 +7,13 @@
 ```
 # 주요 사용법
 
-• NumPy (np.std): 배열의 표준편차를 구합니다. [1] (https://workauto.tistory.com/entry/%ED%8C%8C%EC%9D%B4%EC%8D%AC-numpystd-%ED%95%A8%EC%88%98-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0), [2] (https://engineerer.tistory.com/132)
+* NumPy (np.std): 배열의 표준편차를 구합니다.
 python
 import numpy as np
 
 arr = np.array([10, 20, 30, 40, 50])
 np.std(arr)  # 기본 ddof=0 (모표준편차 기준)
-코드를 사용할 때는 주의가 필요합니다.
+
 - **pandas (`Series.std()`, `DataFrame.std()`)**: 열/행 단위로 표준편차를 계산합니다 [0.6.2, 0.6.3].
   ```python
   import pandas as pd
@@ -23,9 +23,8 @@ np.std(arr)  # 기본 ddof=0 (모표준편차 기준)
 
 # 꼭 알아둘 옵션 (ddof, axis)
 
-• ddof (자유도 보정값): 분모를 N - ddof로 계산합니다.
-        • pandas 기본값 ddof=1: 표본표준편차
-        • NumPy 기본값 ddof=0: 모표준편차
-        • 두 라이브러리 결과를 맞추려면 ddof 값을 통일해야 합니다. [1] (https://wikidocs.net/155511), [2] (https://engineerer.tistory.com/132), [3] (https://cosmosproject.tistory.com/934)
-• axis (pandas/NumPy): 계산 방향을 정합니다. pandas DataFrame 기준 axis=0은 열별, axis=1은 행별 계산입니다. [1] (https://wikidocs.net/155511), [2] (https://cosmosproject.tistory.com/934), [3] (https://workauto.tistory.com/entry/%ED%8C%8C%EC%9D%B4%EC%8D%AC-numpystd-%ED%95%A8%EC%88%98-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
-더 자세한 예시는 파이썬 numpy.std 함수 활용하기에서 확인할 수 있어요. [1] (https://workauto.tistory.com/entry/%ED%8C%8C%EC%9D%B4%EC%8D%AC-numpystd-%ED%95%A8%EC%88%98-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
+* ddof (자유도 보정값): 분모를 N - ddof로 계산합니다.
+  * pandas 기본값 ddof=1: 표본표준편차
+  * NumPy 기본값 ddof=0: 모표준편차
+  * 두 라이브러리 결과를 맞추려면 ddof 값을 통일해야 합니다.
+* axis (pandas/NumPy): 계산 방향을 정합니다. pandas DataFrame 기준 axis=0은 열별, axis=1은 행별 계산입니다.
