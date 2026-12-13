@@ -19,9 +19,10 @@
 
 만약 원본 데이터프레임(df)이 다음과 같다면:
 
-| index | source_city | destination_city
-0 | 서울 | 부산
-1 | 인천 | 제주
+| index | source_city | destination_city |
+| --- | --- | --- |
+| 0 | 서울 | 부산 |
+| 1 | 인천 | 제주 |
 
 위 코드를 실행한 후에는 다음과 같이 route 열이 새롭게 생성됩니다.
 
