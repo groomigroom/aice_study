@@ -6,12 +6,12 @@
 새로운 열에 저장하고 상위 5개 행을 확인하는 코드입니다.
 ```
 
-1. le = LabelEncoder()
+# le = LabelEncoder()
 
 • 의미: 레이블 인코더(LabelEncoder) 도구를 준비하는 과정입니다.
 • 설명: 파이썬의 사이킷런(sklearn) 라이브러리에 있는 LabelEncoder 기능을 가져와서 le라는 짧은 이름의 변수에 담아 사용하겠다고 선언하는 것입니다.
 
-2. df['airline_Label_Encoder'] = le.fit_transform(df['airline'])
+# df['airline_Label_Encoder'] = le.fit_transform(df['airline'])
 
 • 의미: airline 열에 있는 항공사 이름(문자)을 숫자로 바꾸어 새로운 열에 저장합니다.
 • 세부 동작:
@@ -21,12 +21,8 @@
                 • transform (변환): 실제 데이터의 항공사 이름을 앞서 매긴 숫자로 바꿉니다.
         • df['airline_Label_Encoder'] = ...: 숫자로 바뀐 결과를 원본 데이터프레임(df)에 'airline_Label_Encoder'라는 이름의 새로운 열(컬럼)로 추가하여 저장합니다.
 
-3. df.head()
 
-• 의미: 변환이 잘 되었는지 눈으로 확인하기 위해 데이터의 맨 위 5줄을 출력합니다.
-• 설명: head()는 데이터프레임의 가장 앞부분(기본값 5행)을 보여주는 함수입니다. 기존 airline 열 옆에 숫자로 바뀐 airline_Label_Encoder 열이 나란히 잘 생성되었는지 확인할 때 씁니다.
-
-💡 실행 결과 예시
+# 실행 결과 예시
 
 만약 원본 데이터에 항공사 이름만 있었다면, 이 코드를 실행한 후 df.head()의 결과는 다음과 같은 모양이 됩니다.
 
