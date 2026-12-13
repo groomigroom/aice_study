@@ -4,10 +4,9 @@
 그 결과를 각각의 별도 리스트나 변수로 깔끔하게 분리(Unpacking)하기 위해 자주 쓰이는 관용적인 패턴입니다.
 문법 기호를 보완하여 원래의 의도된 코드 형태로 표현하면 다음과 같습니다.
 ```
-python
+```python
 col1, col2 = zip(*df['flight'].apply(lambda x: flight(x)))
-코드를 사용할 때는 주의가 필요합니다.
-이 코드가 작동하는 원리를 3단계로 나누어 이해하면 쉽습니다.
+```
 
 1. df['flight'].apply(lambda x: flight(x))의 결과
 
