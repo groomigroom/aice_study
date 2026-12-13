@@ -17,15 +17,14 @@
 
 # 파이썬에서 그리는 방법
 
-• Matplotlib: plt.boxplot(data)
-• Seaborn: sns.boxplot(data=df, x="그룹", y="값") (범주형 그룹 비교에 편함)
-• Pandas: df.boxplot(column="값", by="그룹") [1] (https://analysisbugs.tistory.com/m/295), [2] (https://wikidocs.net/206302), [3] (https://wikidocs.net/282420), [4] (https://rfriend.tistory.com/410), [5] (https://yhj9855.com/entry/%EC%8B%9C%EA%B0%81%ED%99%94-%ED%8C%8C%EC%9D%B4%EC%8D%AC-%EC%8B%9C%EA%B0%81%ED%99%94-%ED%99%9C%EC%9A%A9-Box-plot)
-python
+* Matplotlib: plt.boxplot(data)
+* Seaborn: sns.boxplot(data=df, x="그룹", y="값") (범주형 그룹 비교에 편함)
+* Pandas: df.boxplot(column="값", by="그룹")
+```python
 import seaborn as sns
 import matplotlib.pyplot as plt
 
 tips = sns.load_dataset("tips")
 sns.boxplot(data=tips, x="day", y="total_bill")
 plt.show()
-코드를 사용할 때는 주의가 필요합니다.
-더 자세한 옵션이나 커스터마이징 예시는 상자 그림 (Box plot, Box-and-Whisker Plot)에서 확인할 수 있어요. [1] (https://rfriend.tistory.com/410)
+```
