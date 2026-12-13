@@ -37,6 +37,6 @@ df_OneHot = pd.DataFrame(encoder, columns = ["class_" + str(oh.categories_[0][i]
 
 | class_First | class_Second | class_Third |
 | --- | --- | --- |
-| 1.0 | 0.0 | 0.0
-| 0.0 | 0.0 | 1.0
-| 0.0 | 1.0 | 0.0
+| 1.0 | 0.0 | 0.0 |
+| 0.0 | 0.0 | 1.0 |
+| 0.0 | 1.0 | 0.0 |
