@@ -7,9 +7,14 @@ from sklearn.linear_model import LinearRegression
 reg = LinearRegression()
 ```
 ------------
-파이썬(사이킷런, scikit-learn)에서 LinearRegression()의 fit() 메서드는 입력 데이터(X)와 정답 데이터(y)를 바탕으로 선형 회귀 모델을 학습시키는 함수입니다. [1] (https://wikidocs.net/207074), [2] (https://kyhh1229.tistory.com/entry/sklearn-fit)
-쉽게 말해 주어진 데이터에 가장 잘 맞는 직선(또는 초평면) 방정식 \(\hat{y} = wx + b\)을 찾기 위해 기울기(가중치, coef_)와 절편(편향, intercept_)을 계산해 모델 안에 저장하는 과정입니다. [1] (https://hojung-testbench.tistory.com/entry/Ai-Python-Linear-Regression-4), [2] (https://tensorflow.blog/2018/11/15/%EC%82%AC%EC%9D%B4%ED%82%B7%EB%9F%B0-%EC%A0%95%EC%A3%BC%ED%96%89-1-linearregression/), [3] (https://inuplace.tistory.com/500), [4] (https://wikidocs.net/207074)
-
+```
+파이썬(사이킷런, scikit-learn)에서 LinearRegression()의 fit()
+메서드는 입력 데이터(X)와 정답 데이터(y)를 바탕으로 선형 회귀 모델을 학습시키는 함수입니다.
+```
+```
+쉽게 말해 주어진 데이터에 가장 잘 맞는 직선(또는 초평면) 방정식 $\(\hat{y} = wx + b\)$을
+찾기 위해 기울기(가중치, coef_)와 절편(편향, intercept_)을 계산해 모델 안에 저장하는 과정입니다.
+```
 fit()이 하는 일
 
 • 데이터 학습: 독립변수 X와 종속변수 y를 받아 두 변수 사이의 관계를 계산합니다.
