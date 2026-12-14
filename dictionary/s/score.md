@@ -21,7 +21,5 @@
 
 | 변수명 | 예시 | 모델 유형 | score() 반환값의 의미 | 이상적인 값 |
 | --- | --- | --- | --- | --- |
-logi_reg	분류 (Classification)	정확도 (Accuracy)	1.0에 가까울수록 좋음
-lr	회귀 (Regression)	결정계수 (R²)	1.0에 가까울수록 좋음
-
-작성 중이신 코드에서 lr이 선형 회귀(LinearRegression)인지 로지스틱 회귀(LogisticRegression)인지, 혹은 사용 중인 데이터셋의 형태를 알려주시면 해당 모델에 맞는 다른 성능 평가 지표(F1-score, MSE 등)와 활용법도 함께 안내해 드릴 수 있습니다.
+| logi_reg | 분류 | (Classification) | 정확도 (Accuracy) | 1.0에 가까울수록 좋음 |
+| lr | 회귀 | (Regression) | 결정계수 (R²) | 1.0에 가까울수록 좋음 |
