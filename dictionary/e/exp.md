@@ -1,4 +1,5 @@
-np.exp는 NumPy(np)에서 자연상수 e(약 2.71828)를 밑으로 하는 지수함수(\(e^{x}\))를 계산하는 함수예요. 숫자 하나뿐만 아니라 리스트나 넘파이 배열에 넣으면 각 원소마다 \(e^{x}\)를 한 번에 계산해 줍니다. [1] (https://woogong80.tistory.com/277), [2] (https://www.reddit.com/r/learnpython/comments/e39zis/what_npexp_does/?tl=ko), [3] (https://wooono.tistory.com/214), [4] (https://cosmosproject.tistory.com/331), [5] (https://www.youtube.com/watch?v=TXR_NHnHnEM)
+np.exp는 NumPy(np)에서 자연상수 e(약 2.71828)를 밑으로 하는 지수함수 $(\(e^{x}\))$를 계산하는 함수예요.
+숫자 하나뿐만 아니라 리스트나 넘파이 배열에 넣으면 각 원소마다 \(e^{x}\)를 한 번에 계산해 줍니다. [1] (https://woogong80.tistory.com/277), [2] (https://www.reddit.com/r/learnpython/comments/e39zis/what_npexp_does/?tl=ko), [3] (https://wooono.tistory.com/214), [4] (https://cosmosproject.tistory.com/331), [5] (https://www.youtube.com/watch?v=TXR_NHnHnEM)
 
 핵심 특징
 
