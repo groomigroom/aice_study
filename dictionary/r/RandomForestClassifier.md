@@ -26,10 +26,18 @@ pred = model.predict(X_test)
 --------------------
 ----------------
 -------------------
-이 코드는 여러 개의 나무를 모아 예측하는 랜덤 포레스트(RandomForest) 모델을 단 하나의 일반 의사결정나무(Decision Tree)와 똑같이 동작하도록 설정하는 코드입니다.
-랜덤 포레스트의 핵심인 '무작위성'과 '앙상블(여러 나무 합치기)' 기능을 모두 끄고, 전체 데이터를 한 번만 학습하도록 제한한 상태입니다. 각 옵션의 구체적인 의미는 다음과 같습니다.
+```python
+rft = RandomForestClassifier(
+    random_state = 0,
+    #나무 개수를 1개로 설정하기
+    n_estimators = 1,
+    #max_feature는 의사결정나무 기준으로 변경하기
+    max_features = None,
+    #부트스트랩 샘플링은 OFF 하기
+    bootstrap = False,
+)
+```
 
-파라미터별 상세 설명
 
 • random_state = 0
 	• 실행할 때마다 결과가 달라지지 않도록 난수 시드(Seed)를 0으로 고정합니다.
