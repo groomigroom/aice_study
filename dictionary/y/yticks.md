@@ -25,8 +25,7 @@ plt.show()
 
 # 핵심 요약
 
-• 눈금(Tick)이란? 그래프 축에 간격을 구분하기 위해 표시하는 작은 선과 그 옆의 숫자(또는 문자)를 말합니다.
-• 첫 번째 인자 (ticks): 눈금을 표시할 실제 y좌표 값들의 리스트를 넣습니다.
-• 두 번째 인자 (labels): 첫 번째 인자로 지정한 위치에 대신 보여줄 문자열 리스트를 넣습니다. (개수가 같아야 합니다.)
-• 관련 함수: x축(가로축) 눈금을 설정할 때는 똑같은 방식으로 plt.xticks()를 사용합니다. [1] (https://translate.google.com/translate?u=https://www.quora.com/What-are-xticks-and-yticks-in-Python-pyplot&hl=ko&sl=en&tl=ko&client=sge), [2] (https://cosmosproject.tistory.com/428), [3] (https://www.youtube.com/watch?v=5psoDztexlI&t=12), [4] (https://jimmy-ai.tistory.com/17), [5] (https://wikidocs.net/92089)
-혹시 지금 그래프를 그리면서 에러가 나거나 원하는 모양대로 눈금이 안 바뀌는 코드가 있다면 공유해 주시겠어요? 상황에 딱 맞게 수정해 드릴 수 있습니다.
+* 눈금(Tick)이란? 그래프 축에 간격을 구분하기 위해 표시하는 작은 선과 그 옆의 숫자(또는 문자)를 말합니다.
+* 첫 번째 인자 (ticks): 눈금을 표시할 실제 y좌표 값들의 리스트를 넣습니다.
+* 두 번째 인자 (labels): 첫 번째 인자로 지정한 위치에 대신 보여줄 문자열 리스트를 넣습니다. (개수가 같아야 합니다.)
+* 관련 함수: x축(가로축) 눈금을 설정할 때는 똑같은 방식으로 plt.xticks()를 사용합니다. 
