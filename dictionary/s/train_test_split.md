@@ -1,5 +1,14 @@
-이 코드는 머신러닝 모델 학습을 위해 전체 데이터를 훈련용(Train) 데이터와 검증/테스트용(Test/Validation) 데이터로 나누는(분할하는) 과정을 수행합니다.
-각 줄의 구체적인 의미는 다음과 같습니다.
+```python
+#validation set 추출을 위한 train_test_split 라이브러리 불러오기
+from sklearn.model_selection import train_test_split
+# scikit learn 예시 코드 비율대로 불러오기
+X_train, X_test, y_train, y_test = train_test_split(x, y, test_size=0.33, random_state=42)
+```
+
+```
+이 코드는 머신러닝 모델 학습을 위해 전체 데이터를 훈련용(Train)
+데이터와 검증/테스트용(Test/Validation) 데이터로 나누는(분할하는) 과정을 수행합니다.
+```
 
 1. 라이브러리 불러오기
 
