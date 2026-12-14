@@ -11,14 +11,13 @@
 * 객체지향 방식. 여러 그래프(subplots)를 다룰 때는 ax.set_ylim(최솟값, 최댓값) 형태로 사용합니다.
 
 
-간단한 예시
+# 간단한 예시
 
-python
+```python
 import matplotlib.pyplot as plt
 
 plt.plot([1, 2, 3], [10, 20, 30])
 plt.ylim(0, 50)  # Y축의 범위를 0부터 50까지로 설정
 plt.show()
-코드를 사용할 때는 주의가 필요합니다.
-데이터의 특정 구간을 확대해서 보거나, 여러 그래프의 Y축 기준을 동일하게 맞춰 비교할 때 자주 활용됩니다. [1] (https://wikidocs.net/206364), [2] (https://workauto.tistory.com/entry/%ED%8C%8C%EC%9D%B4%EC%8D%AC-matplotlibpyplotylim-%ED%95%A8%EC%88%98-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
-혹시 현재 작업 중인 그래프 코드나 원하는 Y축 조건(예: 여백 추가, 눈금 간격 조절, 여러 그래프 축 통일 등)을 알려주시면 그에 맞는 설정 방법을 바로 안내해 드릴 수 있습니다.
+```
+데이터의 특정 구간을 확대해서 보거나, 여러 그래프의 Y축 기준을 동일하게 맞춰 비교할 때 자주 활용됩니다.
