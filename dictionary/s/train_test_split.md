@@ -53,19 +53,19 @@ y_test: X_test에 해당하는 정답 데이터 (전체의 33%)
 
 # shuffle = True
 
-train_test_split에서 shuffle=True는 훈련 세트와 테스트 세트로 나누기 전에 데이터를 무작위로 섞는다는 뜻이에요 (기본값도 True예요). [1] (https://wikidocs.net/193722), [2] (https://velog.io/@vfxpedia/traintestsplit)
+train_test_split에서 shuffle=True는 훈련 세트와 테스트 세트로 나누기 전에 데이터를 무작위로 섞는다는 뜻이에요 (기본값도 True예요).
 
-왜 섞을까?
+# 왜 섞을까?
 
 • 순서 편향 방지: 원본 데이터가 정렬되어 있거나(예: 0번 클래스가 앞쪽, 1번 클래스가 뒤쪽) 시계열·그룹별로 몰려 있으면, 섞지 않았을 때 한쪽 세트에 특정 패턴만 편중될 수 있어요.
 • 일반화 성능 확보: 데이터를 골고루 섞어 나눈 뒤 학습해야 모델이 데이터 순서에 치우치지 않고 잘 학습해요. [1] (https://hyunssssss.tistory.com/entry/%ED%8C%8C%EC%9D%B4%EC%8D%ACtraintestsplit), [2] (https://medium.com/@dagyeom23658/train-test-split-train-test-set-%EB%82%98%EB%88%8C-%EB%95%8C-%EB%AC%B4%EC%A1%B0%EA%B1%B4-suffle-%ED%95%B4%EC%A4%98%EC%95%BC-%ED%95%98%EB%8A%94-%EC%9D%B4%EC%9C%A0-72e3a71b87d3)
 
-shuffle=False와 비교
+# shuffle=False와 비교
 
 • shuffle=True: 데이터를 무작위로 섞은 뒤 자릅니다.
 • shuffle=False: 원래 순서 그대로 앞에서부터 훈련 세트, 뒤쪽을 테스트 세트로 자릅니다. 보통 시간 순서가 중요한 시계열 데이터처럼 순서를 유지해야 할 때 씁니다. [1] (https://m.blog.naver.com/waterhyacinth10/222994343367), [2] (https://rfriend.tistory.com/519)
 
-사용 예시
+# 사용 예시
 
 python
 from sklearn.model_selection import train_test_split
