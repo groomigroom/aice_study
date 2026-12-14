@@ -1,8 +1,9 @@
-파이썬의 시각화 라이브러리인 matplotlib.pyplot에서 yticks()는 그래프의 y축(세로축) 눈금(tick) 위치와 눈금에 표시될 이름(레이블)을 설정하거나 가져오는 함수입니다. [1] (https://wikidocs.net/92089), [2] (https://workauto.tistory.com/entry/%ED%8C%8C%EC%9D%B4%EC%8D%AC-matplotlibpyplotyticks-%ED%95%A8%EC%88%98-%ED%99%9C%EC%9A%A9%ED%95%98%EA%B8%B0)
+```
+파이썬의 시각화 라이브러리인 matplotlib.pyplot에서 yticks()는 그래프의 y축(세로축) 눈금(tick) 위치와 눈금에 표시될 이름(레이블)을 설정하거나 가져오는 함수입니다.
+```
+# 주요 사용법
 
-주요 사용법
-
-python
+```python
 import matplotlib.pyplot as plt
 
 plt.plot([1, 2, 3], [10, 20, 30])
@@ -20,9 +21,9 @@ plt.yticks([])
 plt.yticks(fontsize=12, color='blue', rotation=45)
 
 plt.show()
-코드를 사용할 때는 주의가 필요합니다.
+```
 
-핵심 요약
+# 핵심 요약
 
 • 눈금(Tick)이란? 그래프 축에 간격을 구분하기 위해 표시하는 작은 선과 그 옆의 숫자(또는 문자)를 말합니다.
 • 첫 번째 인자 (ticks): 눈금을 표시할 실제 y좌표 값들의 리스트를 넣습니다.
