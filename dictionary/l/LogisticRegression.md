@@ -22,9 +22,5 @@ model.fit(X_train, y_train)
 pred = model.predict(X_test)  # 클래스 예측 (0 또는 1 등)
 proba = model.predict_proba(X_test)  # 각 클래스에 속할 확률
 ```
-• fit()으로 데이터를 학습시키고, predict()나 predict_proba()로 예측을 수행해요.
-• 데이터가 클 때 반복 횟수가 부족하면 max_iter 값을 늘려주기도 해요. [1] (https://liveyourit.tistory.com/45), [2] (https://blog.naver.com/bnormal16/222070548262), [3] (https://inuplace.tistory.com/522)
-원하시는 방향에 맞춰 더 자세히 알려드릴 수 있어요:
-• 데이터 전처리나 모델 평가 방법(accuracy_score, 혼동 행렬 등) 이어서 보기
-• 다중 분류나 규제(C, penalty) 같은 옵션 설명
-• 지금 사용 중인 데이터 형태나 오류 메시지 공유 후 코드 점검
+* fit()으로 데이터를 학습시키고, predict()나 predict_proba()로 예측을 수행해요.
+* 데이터가 클 때 반복 횟수가 부족하면 max_iter 값을 늘려주기도 해요.
