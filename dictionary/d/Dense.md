@@ -24,11 +24,10 @@ model = Sequential([
     Dense(1, activation="sigmoid")                  # 출력층: 이진 분류용 1개
 ])
 ```
-• 첫 번째 인자(units)는 출력 뉴런 수이고, 커질수록 표현력이 늘어나지만 과적합 위험도 함께 커질 수 있습니다.
-• activation을 생략하면 선형 변환(input @ kernel + bias)만 수행합니다. [1] (https://ssongnote.tistory.com/13), [2] (https://han-py.tistory.com/207), [3] (https://cn-c.tistory.com/78), [4] (https://hyeon-jae.tistory.com/7)
+* 첫 번째 인자(units)는 출력 뉴런 수이고, 커질수록 표현력이 늘어나지만 과적합 위험도 함께 커질 수 있습니다.
+* activation을 생략하면 선형 변환(input @ kernel + bias)만 수행합니다.
 
-같이 알아두면 좋은 점
+# 같이 알아두면 좋은 점
 
-• 대체·변형 표기: import tensorflow as tf 후 tf.keras.layers.Dense(...)로 쓰거나, from tensorflow.keras import layers로 불러와 layers.Dense(...)처럼 쓰는 방식도 같습니다.
-• 다른 층과 조합: 이미지처럼 공간 구조가 있는 데이터는 Conv2D, Flatten 등으로 특징을 뽑거나 1차원으로 편 뒤 Dense를 연결하는 식으로 조합합니다.
-• 더 자세한 옵션과 예제는 위키독스 머신러닝 케라스 다루기 기초 - Dense나 Codename Cathy의 keras.layers.Dense 정리에서 확인할 수 있습니다. [1] (https://wikidocs.net/192928), [2] (https://cn-c.tistory.com/78), [3] (https://hyeon-jae.tistory.com/7), [4] (https://han-py.tistory.com/207)
+* 대체·변형 표기: import tensorflow as tf 후 tf.keras.layers.Dense(...)로 쓰거나, from tensorflow.keras import layers로 불러와 layers.Dense(...)처럼 쓰는 방식도 같습니다.
+* 다른 층과 조합: 이미지처럼 공간 구조가 있는 데이터는 Conv2D, Flatten 등으로 특징을 뽑거나 1차원으로 편 뒤 Dense를 연결하는 식으로 조합합니다.
