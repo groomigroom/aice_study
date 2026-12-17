@@ -1,18 +1,36 @@
-인공지능에서 회귀(Regression)는 입력 데이터의 패턴을 학습해 연속적인 숫자 값(실수)을 예측하는 지도학습 기법이에요. 이름표를 고르는 대신 "대략 얼마인가?"나 "얼마나 될까?"를 계산한다고 보면 쉬워요. [1] (https://www.nvidia.com/ko-kr/glossary/linear-regression-logistic-regression/), [2] (https://potato-ai.xyz/regression-ai-glossary/), [3] (https://star7sss.tistory.com/1036)
+인공지능에서 회귀(Regression)는 입력 데이터의 패턴을 학습해 연속적인 숫자 값(실수)을 예측하는 
+지도학습 기법이에요. 이름표를 고르는 대신 "대략 얼마인가?"나 "얼마나 될까?"를 계산한다고 보면 쉬워요. 
+[1] (https://www.nvidia.com/ko-kr/glossary/linear-regression-logistic-regression/), 
+[2] (https://potato-ai.xyz/regression-ai-glossary/), [3] (https://star7sss.tistory.com/1036)
 
 대표 활용 예시
 
 • 부동산·금융: 집값, 주가, 매출 예측
 • 날씨·환경: 기온, 강수량, 기대 수명 추정
-• 비즈니스: 광고비 변화에 따른 예상 주문량 [1] (https://wikidocs.net/120111), [2] (https://www.nvidia.com/ko-kr/glossary/linear-regression-logistic-regression/), [3] (https://potato-ai.xyz/regression-ai-glossary/), [4] (https://star7sss.tistory.com/1036)
+• 비즈니스: 광고비 변화에 따른 예상 주문량 [1] (https://wikidocs.net/120111), 
+[2] (https://www.nvidia.com/ko-kr/glossary/linear-regression-logistic-regression/), 
+[3] (https://potato-ai.xyz/regression-ai-glossary/), [4] (https://star7sss.tistory.com/1036)
 
 자주 쓰이는 종류와 관련 용어
 
-• 선형 회귀(Linear Regression): 변수 간 관계를 직선(또는 평면) 함수로 나타내 예측 [1] (https://www.ibm.com/kr-ko/think/topics/linear-regression), [2] (https://www.youtube.com/watch?v=06EqCxjrmX0&t=4), [3] (https://wikidocs.net/120111)
-• 비선형 회귀(Non-linear Regression): 곡선 형태로 이어지는 복잡한 관계 모델링 [1] (https://www.nvidia.com/ko-kr/glossary/linear-regression-logistic-regression/)
-• 로지스틱 회귀(Logistic Regression): 이름에 '회귀'가 들어가지만 실제로는 확률을 거쳐 분류(예/아니오 등)에 주로 쓰는 기법 [1] (https://wikidocs.net/120111), [2] (https://www.nvidia.com/ko-kr/glossary/linear-regression-logistic-regression/)
-• 분류(Classification)와의 차이: 회귀는 연속된 숫자, 분류는 정해진 범주(스팸/정상, 고양이/강아지)를 맞혀요. [1] (https://potato-ai.xyz/regression-ai-glossary/), [2] (https://www.nvidia.com/ko-kr/glossary/linear-regression-logistic-regression/)
-용어 자체는 통계학자 프랜시스 골턴이 부모와 자녀의 키가 평균 쪽으로 되돌아가는 현상을 설명하며 쓰던 '되돌아감(regressio)'에서 유래했어요. 더 자세한 사전식 정리는 위키독스 인공지능·머신러닝 사전에서 확인할 수 있어요. [1] (https://www.youtube.com/watch?v=SbV2qKFu4Po), [2] (https://whdrns2013.github.io/ai/20241119_001_regression_and_models/), [3] (https://wikidocs.net/120111)
+• 선형 회귀(Linear Regression): 변수 간 관계를 직선(또는 평면) 함수로 나타내 예측 
+[1] (https://www.ibm.com/kr-ko/think/topics/linear-regression), 
+[2] (https://www.youtube.com/watch?v=06EqCxjrmX0&t=4), [3] (https://wikidocs.net/120111)
+
+• 비선형 회귀(Non-linear Regression): 곡선 형태로 이어지는 복잡한 관계 모델링 
+[1] (https://www.nvidia.com/ko-kr/glossary/linear-regression-logistic-regression/)
+
+• 로지스틱 회귀(Logistic Regression): 이름에 '회귀'가 들어가지만 실제로는 확률을 거쳐 분류(예/아니오 등)에 
+주로 쓰는 기법 [1] (https://wikidocs.net/120111), 
+[2] (https://www.nvidia.com/ko-kr/glossary/linear-regression-logistic-regression/)
+
+• 분류(Classification)와의 차이: 회귀는 연속된 숫자, 분류는 정해진 범주(스팸/정상, 고양이/강아지)를 맞혀요.
+[1] (https://potato-ai.xyz/regression-ai-glossary/), 
+[2] (https://www.nvidia.com/ko-kr/glossary/linear-regression-logistic-regression/)
+
+용어 자체는 통계학자 프랜시스 골턴이 부모와 자녀의 키가 평균 쪽으로 되돌아가는 현상을 설명하며 쓰던 
+'되돌아감(regressio)'에서 유래했어요. 더 자세한 사전식 정리는 위키독스 인공지능·머신러닝 사전에서 확인할 수 있어요. 
+[1] (https://www.youtube.com/watch?v=SbV2qKFu4Po), [2] (https://whdrns2013.github.io/ai/20241119_001_regression_and_models/), [3] (https://wikidocs.net/120111)
 원하시는 이해 깊이나 목적을 알려주시면:
 초보자용 비유 중심 설명수학 공식·평가 지표(MAE, RMSE 등) 정리파이썬 코드 예시
 중에서 딱 맞게 정리해 드릴게요.
