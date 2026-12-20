@@ -1,3 +1,4 @@
+```python
 import xgboost as xgb
 from xgboost import XGBRegressor
 from sklearn.metrics import mean_squared_error, r2_score
@@ -23,3 +24,4 @@ r2 = r2_score(y_val, y_pred)
 
 print(f"RMSE: {rmse:.4f}")
 print(f"R2 Score: {r2:.4f}")
+```
