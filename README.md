@@ -1,3 +1,5 @@
+# 12/21 -> 42page check
+
 # aice_study
 
 * 실습 파일 링크
