@@ -1,4 +1,4 @@
-# 12/21 -> 42page check
+# 12/21 -> 51page check -> 15-3
 
 # aice_study
 
