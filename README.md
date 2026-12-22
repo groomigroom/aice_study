@@ -1,4 +1,4 @@
-# 12/21 -> 120 countplot부터page check -> 15-4
+# 12/21 -> 126부터page check -> 15-4
 
 # aice_study
 
