@@ -1,4 +1,4 @@
-# 12/21 -> 138부터page check -> 15-4
+# 12/21 -> 151부터page check -> 15-4
 
 # aice_study
 
