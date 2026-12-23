@@ -1,4 +1,4 @@
-# 12/21 -> 160 apply부터page check -> 32-
+# 12/21 -> 188부터 2-0
 
 # aice_study
 
