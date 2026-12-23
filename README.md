@@ -1,4 +1,4 @@
-# 12/21 -> 159부터page check -> 32-
+# 12/21 -> 159 zip이랑 lambda부터page check -> 32-
 
 # aice_study
 
