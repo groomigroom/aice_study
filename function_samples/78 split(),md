@@ -1,0 +1,30 @@
+```
+split()은 파이썬 문자열을 지정한 기준(구분자)으로 잘라서 리스트(list)로 돌려주는 메서드예요. 기본 문법은 문자열.split(sep=None, maxsplit=-1)입니다. [1] (https://wikidocs.net/33018), [2] (https://blockdmask.tistory.com/469), [3] (https://leftday.tistory.com/103)
+
+기본 사용법
+
+• 인자 없이 호출(공백 기준): 띄어쓰기, 탭, 줄바꿈 같은 공백을 기준으로 자르고, 연속된 공백은 하나로 취급해요.python
+"a  b\nc".split()  # ['a', 'b', 'c']
+코드를 사용할 때는 주의가 필요합니다.
+• 구분자(sep) 지정: 쉼표(,), 점(.), 콜론(:) 등 원하는 문자를 기준으로 나눕니다.python
+"apple,banana,grape".split(",")  # ['apple', 'banana', 'grape']
+코드를 사용할 때는 주의가 필요합니다.
+• 분할 횟수(maxsplit) 제한: 앞에서부터 지정한 횟수만큼만 자르고, 나머지는 마지막 요소에 묶어 둡니다. [1] (https://m.blog.naver.com/jazzlubu/223509230300), [2] (https://python101.tistory.com/entry/%ED%8C%8C%EC%9D%B4%EC%8D%AC-split-%ED%95%A8%EC%88%98-%EC%82%AC%EC%9A%A9%EB%B2%95), [3] (https://rrohchan.tistory.com/29), [4] (https://blockdmask.tistory.com/469), [5] (https://leftday.tistory.com/103)
+python
+"a,b,c,d".split(",", 2)          # ['a', 'b', 'c,d']
+"a,b,c,d".split(sep=",", maxsplit=2)  # ['a', 'b', 'c,d']
+코드를 사용할 때는 주의가 필요합니다.
+
+자주 쓰는 패턴 & 주의점
+
+• 사용자 입력 한 줄 나누기: input()으로 받은 값을 공백이나 기호 기준으로 바로 변수에 담을 때 자주 씁니다.python
+a, b = input().split()        # 예: "10 20" -> a='10', b='20'
+x, y = input().split(":")     # 예: "toy1:toy2" -> x='toy1', y='toy2'
+코드를 사용할 때는 주의가 필요합니다.
+• 구분자 명시 차이: split(" ")는 정확히 " "만 기준으로 자르지만, split()은 연속 공백·개행까지 묶어서 처리해요.
+• 빈 문자열 요소: 구분자를 직접 넣으면 양끝이나 연속된 구분자 자리에 ''가 생길 수 있어요.python
+"1,2,,3,".split(",")  # ['1', '2', '', '3', '']
+코드를 사용할 때는 주의가 필요합니다.
+• 위치 인자 순서: maxsplit을 위치 인자로 넘기려면 앞에 sep을 함께 적어줘야 해요 ("a,b".split(1)은 불가, "a,b".split(maxsplit=1)은 가능). [1] (https://dojang.io/mod/page/view.php?id=2179), [2] (https://wikidocs.net/33018), [3] (https://blockdmask.tistory.com/469), [4] (https://m.blog.naver.com/jazzlubu/223509230300), [5] (https://leftday.tistory.com/103), [6] (https://rrohchan.tistory.com/29), [7] (https://dense.tistory.com/entry/Python-split-split-%ED%95%A8%EC%88%98%EB%A1%9C-%EB%AC%B8%EC%9E%90%EC%97%B4-%EC%AA%BC%EA%B0%9C%EA%B8%B0)
+예제나 매개변수 설명을 더 보려면 파이썬 split 함수 정리 및 예제나 파이썬 split() 함수 사용법도 참고해 보세요. [1] (https://blockdmask.tistory.com/469), [2] (https://python101.tistory.com/entry/%ED%8C%8C%EC%9D%B4%EC%8D%AC-split-%ED%95%A8%EC%88%98-%EC%82%AC%EC%9A%A9%EB%B2%95)
+```
