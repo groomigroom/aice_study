@@ -1,4 +1,4 @@
-# 12/21 -> 213부터
+# 12/21 -> 216 DecisionTreeClassifier부터
 
 # aice_study
 
