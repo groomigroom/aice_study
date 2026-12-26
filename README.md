@@ -1,5 +1,7 @@
 # 321부터
 
+321p.ipynb 수정하기 ---> 해서 function_samples에 넣기
+
 # aice_study
 
 * 실습 파일 링크
