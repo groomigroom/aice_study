@@ -1,6 +1,6 @@
-# 321부터
+# 321부터 그리고 일단 335부터보기
 
-321p.ipynb 수정하기 ---> 해서 function_samples에 넣기
+# 321p.ipynb 수정하기 ---> 해서 function_samples에 넣기
 
 # aice_study
 
