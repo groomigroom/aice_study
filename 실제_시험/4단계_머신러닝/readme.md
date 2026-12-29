@@ -40,6 +40,28 @@ rf.fit(X_train, y_train)
 - 출력된 그래프에서 가장 높은 중요도를 보이는 feature명을 '답안11' 변수에 저장해 주세요.
    - 예시) 답안11 = 'data'
 ---
+```
+머신러닝에서 변수중요도(Feature Importance)는 각 입력 변수가 모델의 예측이나 분류 결과에 얼마나 크게 기여했는지를 수치화한 지표예요. 쉽게 말해 "모델이 답을 맞힐 때 어떤 컬럼을 제일 많이 참고했는가"를 보여줍니다. [1] (https://wikidocs.net/276601), [2] (https://modigliani-dx-workshop.tistory.com/entry/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D-%EA%B8%B0%EB%B0%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%83%90%EC%83%89-%EB%B3%80%EC%88%98-%EC%A4%91%EC%9A%94%EB%8F%84-Feature-Importance)
+
+핵심 포인트
+
+• 블랙박스 해석: 모델이 어떤 근거로 판단했는지 파악해 설명력을 높입니다.
+• 상대적 기여도: 보통 트리 기반 모델에서는 전체 변수 중요도의 합이 1이 되도록 산출되며, 값이 클수록 영향력이 큽니다.
+• 방향성은 별도 확인: 중요도가 높다고 해서 값이 커질 때 예측이 오르는지 내리는지(+/- 방향)까지 바로 알려주지는 않습니다. [1] (https://hjfm.tistory.com/16), [2] (https://benban.tistory.com/66), [3] (https://wikidocs.net/276601)
+
+대표 측정 방식
+
+• 불순도 기반(MDI / feature_importances_): 결정 트리·랜덤 포레스트·부스팅 계열에서 노드를 나눌 때 지니 불순도나 엔트로피가 줄어든 평균량으로 계산합니다. 빠르지만 범주 수가 많은 변수에 치우칠 수 있습니다. [1] (https://hjfm.tistory.com/16), [2] (https://modigliani-dx-workshop.tistory.com/entry/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D-%EA%B8%B0%EB%B0%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%83%90%EC%83%89-%EB%B3%80%EC%88%98-%EC%A4%91%EC%9A%94%EB%8F%84-Feature-Importance), [3] (https://velog.io/@koblue/ML-%EB%B3%80%EC%88%98-%EC%A4%91%EC%9A%94%EB%8F%84Feature-importance), [4] (https://benban.tistory.com/66)
+• 순열 중요도(Permutation Importance): 특정 변수 값만 무작위로 섞었을 때 모델 성능이 얼마나 떨어지는지로 봅니다. 모델 종류와 무관하게 쓰기 좋습니다. [1] (https://velog.io/@koblue/ML-%EB%B3%80%EC%88%98-%EC%A4%91%EC%9A%94%EB%8F%84Feature-importance), [2] (https://benban.tistory.com/66)
+• 변수 제거 중요도(Drop-column Importance): 해당 변수를 빼고 재학습했을 때의 성능 하락을 봅니다. 직관적이지만 연산 비용이 큽니다. [1] (https://velog.io/@koblue/ML-%EB%B3%80%EC%88%98-%EC%A4%91%EC%9A%94%EB%8F%84Feature-importance), [2] (https://benban.tistory.com/66)
+• SHAP 등 설명 기법: 전역 중요도뿐 아니라 개별 예측 단위의 기여도까지 함께 볼 때 자주 씁니다. [1] (https://silvercoding.tistory.com/69)
+
+활용 예시와 주의할 점
+
+• 활용: 매출 예측에서 날씨·프로모션의 비중 파악, 하위 변수 제거를 통한 변수 선택(Feature Selection) 및 과적합 완화. [1] (https://wikidocs.net/273832), [2] (https://modigliani-dx-workshop.tistory.com/entry/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D-%EA%B8%B0%EB%B0%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%83%90%EC%83%89-%EB%B3%80%EC%88%98-%EC%A4%91%EC%9A%94%EB%8F%84-Feature-Importance), [3] (https://www.inflearn.com/community/questions/96496/%EB%9E%9C%EB%8D%A4%ED%8F%AC%EB%A0%88%EC%8A%A4%ED%8A%B8%EC%99%80-%EB%B3%80%EC%88%98%EC%A4%91%EC%9A%94%EB%8F%84-feature-importance?srsltid=AY6E9623rTmuUxDR2jVWy1usKv2CYfIdi-lwWHPfBBxCbl4TtgEgdilv)
+• 주의: 변수 간 상관관계가 크면 중요도가 분산되거나 왜곡될 수 있고, "중요도가 높다 = 인과관계가 있다"로 바로 단정하면 안 됩니다. 자세한 계산 차이는 변수 중요도 비교 정리나 머신러닝 변수 중요도 해설에서 함께 볼 수 있습니다. [1] (https://modigliani-dx-workshop.tistory.com/entry/%EB%A8%B8%EC%8B%A0%EB%9F%AC%EB%8B%9D-%EA%B8%B0%EB%B0%98-%EB%8D%B0%EC%9D%B4%ED%84%B0-%ED%83%90%EC%83%89-%EB%B3%80%EC%88%98-%EC%A4%91%EC%9A%94%EB%8F%84-Feature-Importance), [2] (https://velog.io/@koblue/ML-%EB%B3%80%EC%88%98-%EC%A4%91%EC%9A%94%EB%8F%84Feature-importance), [3] (https://benban.tistory.com/66)
+원하시면 사용 중인 모델 종류나 분석 목적(해석·변수 제거·SHAP 비교)을 알려주세요. 그에 맞춰 어떤 중요도 지표를 쓰는 게 맞는지 구체적으로 정리해 드릴게요.
+```
 
 ```python
 # [11번 샘플 코드] 
