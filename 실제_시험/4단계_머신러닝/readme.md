@@ -50,3 +50,36 @@ sns.barplot(x='importance', y='feature', data=fi, palette='viridis')
 
 답안11 = 'Speed_Per_Hour'
 ```
+
+
+### **12. 앞서 학습시킨 DecisionTree와 RandomForest 모델의 성능을 평가하려고 합니다.**
+### **&nbsp;&nbsp;&nbsp;&nbsp;아래 가이드에 따라 각 모델의 MAE(Mean Absolute Error)를 산출하는 코드의 오류를 정정하세요.**
+
+* **
+- 성능 평가는 검증데이터셋을 활용하세요
+- 앞서 만든 DecisionTree 모델로 y값을 예측하고, 그 결과를 y_pred_dt 변수에 저장하세요
+- 검증 정답(y_valid)과 예측값(y_pred_dt)의 MAE를 구하고 dt_mae 변수에 저장하세요
+- 앞서 만든 RandomForest 모델로 y값을 예측하고, 그 결과를 y_pred_rf에 저장하세요
+- 검증 정답(y_valid)과 예측값(y_pred_rf)의 MAE를 구하고 rf_mae 변수에 저장하세요
+- 2개 모델의 MAE값을 출력하세요.
+- 두 모델의 MAE 결과를 비교했을 때, 성능이 더 우수한 모델의 이름을 '답안12' 변수에 저장해 주세요.
+  - 예시) 답안12 = 'model'
+---
+
+```python
+# [12 샘플 코드]
+
+y_pred_dt = dt.predict(X_valid)
+y_pred_rf = rf.predict(X_valid)
+
+from sklearn.metrics import mean_absolute_error
+
+dt_mae = mean_absolute_error(y_valid, y_pred_dt)
+rf_mae = mean_absolute_error(y_valid, y_pred_rf)
+
+
+print(dt_mae)
+print(rf_mae)
+
+답안12 = 'RandomForest'
+```
