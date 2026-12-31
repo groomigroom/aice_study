@@ -40,6 +40,7 @@ tf.random.set_seed(1)
 
 model = Sequential()
 model.add(Dense(64, activation='selu', input_dim=X.shape[1]))
+# 뉴런 64개
 model.add(Dropout(0.1))
 model.add(Dense(32, activation='selu'))
 model.add(Dense(16, activation='selu'))
