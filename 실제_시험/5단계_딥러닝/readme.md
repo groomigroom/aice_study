@@ -72,3 +72,7 @@ history = model.fit(X_train, y_train, batch_size=128, epochs=30,
                     validation_data=(X_valid, y_valid), callbacks=[estop])
 
 ```
+
+# Dropout 의미
+
+https://github.com/groomigroom/aice_study/blob/main/dictionary/d/Dropout.md
