@@ -141,3 +141,35 @@ history = model.fit(X_train, y_train, batch_size=128, epochs=30,
 원하시면 학습 곡선 시각화 코드나 최종 예측·평가(predict, MSE/RMSE 계산) 코드도 바로 이어서 짜 드릴 수 있어요.
 
 ```
+
+-------------------
+-------------------
+-------------------
+
+### **14. 앞서 만든 딥러닝 모델의 일반화 성능(Generalization Performance)을 평가하려고 합니다.**
+### **&nbsp;&nbsp;&nbsp;&nbsp;matplotlib 라이브러리 활용해서, 학습 MSE와 검증 MSE의 변화를 그래프로 시각화하세요.**
+* **
+- 아래 가이드에 따라 MSE 변화를 시각화하는 코드를 완성하세요.
+    - 1개의 그래프에 학습 MSE과 검증 MSE 2가지를 모두 표시하세요.
+    - 위 2가지 각각의 범례를 'mse', 'val_mse'로 표시하세요.
+    - 그래프의 타이틀은 'Model MSE'로 표시하세요.
+    - X축에는 'Epoch'라고 표시하고 Y축에는 'MSE'라고 표시하세요.
+    - 코드의 빈칸 '< blank14-1 >' 과 '< blank14-2 >'을 채우고 코드를 실행하세요.
+- '< blank14-1 >', '< blank14-2 >' 빈칸에 들어갈 내용을 '답안14_1', '답안14_2' 변수에 저장해 주세요.
+    - 예시) 답안14_0 = 'data'
+---
+```python
+# [14 샘플 코드]
+
+plt.plot(history.history["mse"])
+plt.plot(history.history["val_mse"])
+plt.title("Model MSE")
+plt.xlabel("Epoch")
+plt.ylabel("MSE")
+plt.legend(['mse', 'val_mse'])
+plt.show()
+
+
+답안14_1 = 'history.history'
+답안14_2 = 'legend'
+```
