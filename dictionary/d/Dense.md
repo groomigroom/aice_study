@@ -45,3 +45,12 @@ model.add(Dense(units=1, input_shape=(1,), kernel_initializer=initializer))
 * input_shape=(1,): 모델에 **들어오는 입력 데이터의 형태(차원)**를 지정합니다. (1,)은 1차원 데이터(특성 1개짜리 데이터, 예: 공부 시간 1개만 입력해서 시험 점수를 예측할 때)를 의미합니다. 파이썬 문법상 요소가 1개인 튜플(Tuple)을 만들 때는 반드시 뒤에 쉼표(,)를 붙여야 하므로 (1)이 아닌 (1,)로 표기합니다.
 * 참고: input_shape는 모델의 맨 첫 번째 층에만 적어주면 됩니다.
 * kernel_initializer=initializer: 이 층의 가중치(커널, Kernel)를 초기화할 때, 위 2번 줄에서 미리 만들어 둔 GlorotUniform(seed=42) 방식을 적용하겠다는 뜻입니다.
+
+-----------
+-----------
+-----------
+# input_dim
+
+model.add(Dense(64, activation='selu', input_dim=X.shape[1]))
+
+input_dim은 모델에 들어가는 입력 데이터(독립변수, 특성)의 개수
